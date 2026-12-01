@@ -1,0 +1,4972 @@
+{
+ "recovered (n>=3)": [
+  {
+   "id": "common_voice_en_83299",
+   "ref": "you do not happen to have eight thousand bucks on you",
+   "n": 4,
+   "nbest": [
+    [
+     "you do not happen to have a one thousand bucks on you",
+     -0.355
+    ],
+    [
+     "you do not happen to have eight thousand bucks on you",
+     -0.405
+    ],
+    [
+     "you do not have been to have a one thousand bucks on you",
+     -0.431
+    ],
+    [
+     "you do not have been to have eight thousand bucks on you",
+     -0.481
+    ],
+    [
+     "you do not happen to have $eight thousand on you",
+     -0.5
+    ]
+   ],
+   "llm1": "you do not happen to have a one thousand bucks on you",
+   "llm5": "you do not happen to have eight thousand bucks on you",
+   "adaptive": "you do not happen to have eight thousand bucks on you",
+   "wer_top1": 0.182,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19867712",
+   "ref": "whilst at college dave met singer and songwriter adrian snell",
+   "n": 5,
+   "nbest": [
+    [
+     "whilst at college dave met singer and songwriter adrian snow",
+     -0.455
+    ],
+    [
+     "while stuck college dave met singer and songwriter adrian snow",
+     -0.507
+    ],
+    [
+     "while statt college dave met singer and songwriter adrian snow",
+     -0.538
+    ],
+    [
+     "while stat college dave met singer and songwriter adrian snow",
+     -0.556
+    ],
+    [
+     "whilst at college dave met singer and songwriter adrian snell",
+     -0.583
+    ]
+   ],
+   "llm1": "whilst at college dave met singer and songwriter adrian snow",
+   "llm5": "whilst at college dave met singer and songwriter adrian snell",
+   "adaptive": "whilst at college dave met singer and songwriter adrian snell",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19740251",
+   "ref": "it is the least populated municipality in panay island",
+   "n": 4,
+   "nbest": [
+    [
+     "it is the least populated municipality in panay ireland",
+     -0.259
+    ],
+    [
+     "it is the least populated municipality in penet ireland",
+     -0.33
+    ],
+    [
+     "it is the least populated municipality in penay ireland",
+     -0.334
+    ],
+    [
+     "it is the least populated municipality in penne ireland",
+     -0.336
+    ],
+    [
+     "it is the least populated municipality in panay island",
+     -0.383
+    ]
+   ],
+   "llm1": "it is the least populated municipality in panay island",
+   "llm5": "it is the least populated municipality in panay island",
+   "adaptive": "it is the least populated municipality in panay island",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_36388776",
+   "ref": "the modern throw in comes from the nineteenth century english public school football games",
+   "n": 3,
+   "nbest": [
+    [
+     "the more done throw in comes from the nineteenth century english public school football games",
+     -0.186
+    ],
+    [
+     "the modern throw in comes from the nineteenth century english public school football games",
+     -0.224
+    ],
+    [
+     "the more done throw incomes from the nineteenth century english public school football games",
+     -0.311
+    ],
+    [
+     "the more done throw income from the nineteenth century english public school football games",
+     -0.341
+    ],
+    [
+     "the modern throw incomes from the nineteenth century english public school football games",
+     -0.345
+    ]
+   ],
+   "llm1": "the modern throw in comes from the nineteenth century english public school football games",
+   "llm5": "the modern throw in comes from the nineteenth century english public school football games",
+   "adaptive": "the modern throw in comes from the nineteenth century english public school football games",
+   "wer_top1": 0.143,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18792254",
+   "ref": "the spelling liebfraumilch is more common on labels of exported wine",
+   "n": 4,
+   "nbest": [
+    [
+     "the spelling leapframoch is more common on labels of exported wine",
+     -0.282
+    ],
+    [
+     "the spelling leap framel is more common on labels of exported wine",
+     -0.345
+    ],
+    [
+     "the spelling leap frow milk is more common on labels of exported wine",
+     -0.367
+    ],
+    [
+     "the spelling leapframoch is more common on labels of exported one",
+     -0.371
+    ],
+    [
+     "the spelling leap framelch is more common on labels of exported wine",
+     -0.385
+    ]
+   ],
+   "llm1": "the spelling liebfraumilch is more common on labels of exported wine",
+   "llm5": "the spelling liebfraumilch is more common on labels of exported wine",
+   "adaptive": "the spelling liebfraumilch is more common on labels of exported wine",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_26989422",
+   "ref": "woodford wrote a piece that was published in pound is early exile magazine",
+   "n": 3,
+   "nbest": [
+    [
+     "woodford wrote a piece that was published in pounds early exile magazine",
+     -0.183
+    ],
+    [
+     "woodford wrote a piece that was published in pound is early exile magazine",
+     -0.226
+    ],
+    [
+     "woodford wrote a piece that was published in pounds early xyle magazine",
+     -0.324
+    ],
+    [
+     "woodford wrote a piece that was published in pounds early xile magazine",
+     -0.324
+    ],
+    [
+     "woodford wrote a piece that was published in pounds early xl magazine",
+     -0.343
+    ]
+   ],
+   "llm1": "woodford wrote a piece that was published in pounds early exile magazine",
+   "llm5": "woodford wrote a piece that was published in pound is early exile magazine",
+   "adaptive": "woodford wrote a piece that was published in pound is early exile magazine",
+   "wer_top1": 0.154,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_21645883",
+   "ref": "it was bought by an antique dealer in dendermonde from whom renders acquired it",
+   "n": 4,
+   "nbest": [
+    [
+     "it was bought by an antique dealer in dendermond from whom renders acquired it",
+     -0.197
+    ],
+    [
+     "it was bought by an antique dealer in dendermonde from whom renders acquired it",
+     -0.252
+    ],
+    [
+     "it was bought by an antique dealer in dendermond from whom render is acquired it",
+     -0.254
+    ],
+    [
+     "it was bought by an antique dealer in dendermond from whom render acquired it",
+     -0.301
+    ],
+    [
+     "it was bought by an antique dealer in denderman from whom render is acquired it",
+     -0.304
+    ]
+   ],
+   "llm1": "it was bought by an antique dealer in dendermonde from whom renders acquired it",
+   "llm5": "it was bought by an antique dealer in dendermonde from whom renders acquired it",
+   "adaptive": "it was bought by an antique dealer in dendermonde from whom renders acquired it",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19497657",
+   "ref": "the munda people probably descended from austroasiatic migrants from southeast asia",
+   "n": 4,
+   "nbest": [
+    [
+     "the munda people probably descended from austro aziatic migrants from southeast asia",
+     -0.234
+    ],
+    [
+     "the munda people probably descended from austro asiatic migrants from southeast asia",
+     -0.26
+    ],
+    [
+     "the munda people probably descended from austro azeatic migrants from southeast asia",
+     -0.264
+    ],
+    [
+     "the munda people probably descended from austro asianic migrants from southeast asia",
+     -0.308
+    ],
+    [
+     "the mundo people probably descended from austro aziatic migrants from southeast asia",
+     -0.325
+    ]
+   ],
+   "llm1": "the munda people probably descended from austroasiatic migrants from southeast asia",
+   "llm5": "the munda people probably descended from austroasiatic migrants from southeast asia",
+   "adaptive": "the munda people probably descended from austroasiatic migrants from southeast asia",
+   "wer_top1": 0.182,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_36613274",
+   "ref": "issa rae was also named as an executive producer",
+   "n": 4,
+   "nbest": [
+    [
+     "issa ray was also named as an executive producer",
+     -0.236
+    ],
+    [
+     "issa rey was also named as an executive producer",
+     -0.368
+    ],
+    [
+     "this array was also named as an executive producer",
+     -0.388
+    ],
+    [
+     "issa rei was also named as an executive producer",
+     -0.417
+    ],
+    [
+     "it is array was also named as an executive producer",
+     -0.42
+    ]
+   ],
+   "llm1": "issa rae was also named as an executive producer",
+   "llm5": "issa rae was also named as an executive producer",
+   "adaptive": "issa rae was also named as an executive producer",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_35175611",
+   "ref": "tara brady of the irish times awarded the film two stars out of five",
+   "n": 5,
+   "nbest": [
+    [
+     "terabrade of the irish times awarded the film two stars out of five",
+     -0.477
+    ],
+    [
+     "tara brady of the irish times awarded the film two stars out of five",
+     -0.488
+    ],
+    [
+     "tara braddy of the irish times awarded the film two stars out of five",
+     -0.491
+    ],
+    [
+     "tara bradi of the irish times awarded the film two stars out of five",
+     -0.504
+    ],
+    [
+     "terabradi of the irish times awarded the film two stars out of five",
+     -0.56
+    ]
+   ],
+   "llm1": "the irish times awarded the film two stars out of five",
+   "llm5": "tara brady of the irish times awarded the film two stars out of five",
+   "adaptive": "tara brady of the irish times awarded the film two stars out of five",
+   "wer_top1": 0.143,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19449692",
+   "ref": "the film was directed by michael almereyda and shot in post hurricane katrina new orleans",
+   "n": 3,
+   "nbest": [
+    [
+     "the film was directed by michael almereda and shot in post hurricane katrina new orleans",
+     -0.182
+    ],
+    [
+     "the film was directed by michael almareda and shot in post hurricane katrina new orleans",
+     -0.208
+    ],
+    [
+     "the film was directed by michael almarada and shot in post hurricane katrina new orleans",
+     -0.274
+    ],
+    [
+     "the film was directed by michael almerida and shot in post hurricane katrina new orleans",
+     -0.306
+    ],
+    [
+     "the film was directed by michael almorada and shot in post hurricane katrina new orleans",
+     -0.316
+    ]
+   ],
+   "llm1": "the film was directed by michael almera and shot in post hurricane katrina new orleans",
+   "llm5": "the film was directed by michael almereyda and shot in post hurricane katrina new orleans",
+   "adaptive": "the film was directed by michael almereyda and shot in post hurricane katrina new orleans",
+   "wer_top1": 0.067,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_677277",
+   "ref": "this peach tart is tasty",
+   "n": 4,
+   "nbest": [
+    [
+     "this peach tarts tasty",
+     -0.39
+    ],
+    [
+     "this peach tart is tasty",
+     -0.455
+    ],
+    [
+     "this peach tart tastes tasty",
+     -0.727
+    ],
+    [
+     "these peach tarts tasty",
+     -0.876
+    ],
+    [
+     "this peach starts tasty",
+     -0.928
+    ]
+   ],
+   "llm1": "this peach tart is tasty",
+   "llm5": "this peach tart is tasty",
+   "adaptive": "this peach tart is tasty",
+   "wer_top1": 0.4,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_17274329",
+   "ref": "how can i help you madam",
+   "n": 4,
+   "nbest": [
+    [
+     "how can i help you madame",
+     -0.359
+    ],
+    [
+     "how can i help you madam",
+     -0.396
+    ],
+    [
+     "how can i hear you madame",
+     -0.421
+    ],
+    [
+     "how can i hear you madam",
+     -0.472
+    ],
+    [
+     "how can i hear of you madame",
+     -0.748
+    ]
+   ],
+   "llm1": "how can i help you madame",
+   "llm5": "how can i help you madam",
+   "adaptive": "how can i help you madam",
+   "wer_top1": 0.167,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_26610339",
+   "ref": "there is a proven basque substrate in the development of gascon",
+   "n": 4,
+   "nbest": [
+    [
+     "there is a proven bask substrate in the development of gaskon",
+     -0.307
+    ],
+    [
+     "there is a proven bask substrate in the development of guests gone",
+     -0.321
+    ],
+    [
+     "there is a proven bask substrate in the development of guest gone",
+     -0.398
+    ],
+    [
+     "there is a proven bask substrate in the development of gascon",
+     -0.405
+    ],
+    [
+     "there is a proven bask substrate in the development of gaskone",
+     -0.411
+    ]
+   ],
+   "llm1": "there is a proven bask substrate in the development of gascon",
+   "llm5": "there is a proven basque substrate in the development of gascon",
+   "adaptive": "there is a proven basque substrate in the development of gascon",
+   "wer_top1": 0.182,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_537275",
+   "ref": "he did find it soon after dawn and not far from the sand pits",
+   "n": 5,
+   "nbest": [
+    [
+     "he did find it soon up a dawn and not far from the sand pits",
+     -0.289
+    ],
+    [
+     "he did find it soon up a dawn and not far from the sandpits",
+     -0.296
+    ],
+    [
+     "he did find it soon up a dawn and not far from the sanfits",
+     -0.324
+    ],
+    [
+     "he did find it soon after dawn and not far from the sand pits",
+     -0.329
+    ],
+    [
+     "he did find it soon up at dawn and not far from the sand pits",
+     -0.332
+    ]
+   ],
+   "llm1": "he did find it soon up a dawn and not far from the sand pits",
+   "llm5": "he did find it soon after dawn and not far from the sand pits",
+   "adaptive": "he did find it soon after dawn and not far from the sand pits",
+   "wer_top1": 0.143,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_10981",
+   "ref": "no doubt the impact had caused a flash of fire",
+   "n": 3,
+   "nbest": [
+    [
+     "no doubt the impact height caused a flash of fire",
+     -0.195
+    ],
+    [
+     "no doubt the impact had caused a flash of fire",
+     -0.257
+    ],
+    [
+     "no doubt the impact height cause a flash of fire",
+     -0.33
+    ],
+    [
+     "no doubt the impact had cause a flash of fire",
+     -0.354
+    ],
+    [
+     "no doubt the impact had cause of flash of fire",
+     -0.444
+    ]
+   ],
+   "llm1": "no doubt the impact height caused a flash of fire",
+   "llm5": "no doubt the impact had caused a flash of fire",
+   "adaptive": "no doubt the impact had caused a flash of fire",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_21341991",
+   "ref": "the song has also been covered and parodied by several artists",
+   "n": 4,
+   "nbest": [
+    [
+     "the song has also been covered and paraded by several artists",
+     -0.248
+    ],
+    [
+     "the song has also been covered and perverted by several artists",
+     -0.323
+    ],
+    [
+     "the song has also been covered and edited by several artists",
+     -0.359
+    ],
+    [
+     "the song has also been covered and bettered by several artists",
+     -0.368
+    ],
+    [
+     "the song has also been covered and provided by several artists",
+     -0.389
+    ]
+   ],
+   "llm1": "the song has also been covered and parodied by several artists",
+   "llm5": "the song has also been covered and parodied by several artists",
+   "adaptive": "the song has also been covered and parodied by several artists",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_25091038",
+   "ref": "the geologic units of the belcher islands are proterozoic in age",
+   "n": 4,
+   "nbest": [
+    [
+     "the geologic units of the belcher islands are proterozoic in h",
+     -0.239
+    ],
+    [
+     "the geologic units of the beltra islands are proterozoic in h",
+     -0.299
+    ],
+    [
+     "the geologic units of the belcher islands are proterozoic and h",
+     -0.351
+    ],
+    [
+     "the geologic units of the belcher islands are proterozoic in age",
+     -0.374
+    ],
+    [
+     "the geologic units of the belcher islands are proteerozoic in h",
+     -0.375
+    ]
+   ],
+   "llm1": "the geologic units of the belcher islands are proterozoic in age",
+   "llm5": "the geologic units of the belcher islands are proterozoic in age",
+   "adaptive": "the geologic units of the belcher islands are proterozoic in age",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_635211",
+   "ref": "did you learn anything the englishman asked eager to hear what it might be",
+   "n": 4,
+   "nbest": [
+    [
+     "did you learn anything the englishman asked either to hear what it might be",
+     -0.234
+    ],
+    [
+     "did you learn anything the englishman asked eager to hear what it might be",
+     -0.237
+    ],
+    [
+     "did you learn anything the englishman asked iga to hear what it might be",
+     -0.313
+    ],
+    [
+     "did you learn anything the englishmen asked eager to hear what it might be",
+     -0.316
+    ],
+    [
+     "did you learn anything the englishmen asked either to hear what it might be",
+     -0.317
+    ]
+   ],
+   "llm1": "did you learn anything the englishman asked eagerly",
+   "llm5": "did you learn anything the englishman asked eager to hear what it might be",
+   "adaptive": "did you learn anything the englishman asked eager to hear what it might be",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_23702594",
+   "ref": "it provides pregnancy and neonatal care within the greater perth metropolitan area",
+   "n": 5,
+   "nbest": [
+    [
+     "it provides pregnancy and neonatal care within the greater percentral polymeria",
+     -0.413
+    ],
+    [
+     "it provides pregnancy and unique care within the greater percentral polymeria",
+     -0.504
+    ],
+    [
+     "it provides pregnancy and neonatal care within the greater persona for polymeria",
+     -0.511
+    ],
+    [
+     "it provides pregnancy and neonatal care within the greater personner polymeria",
+     -0.515
+    ],
+    [
+     "it provides pregnancy and neonatal care within the greater personnel polymeria",
+     -0.521
+    ]
+   ],
+   "llm1": "it provides pregnancy and neonatal care within the greater perth metropolitan area",
+   "llm5": "it provides pregnancy and neonatal care within the greater perth metropolitan area",
+   "adaptive": "it provides pregnancy and neonatal care within the greater perth metropolitan area",
+   "wer_top1": 0.25,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_23665482",
+   "ref": "following the sudden death of the band is manager tony fletcher the chameleons disbanded",
+   "n": 4,
+   "nbest": [
+    [
+     "following the sudden death of the band is manager tony fletcher the camelians disbanded",
+     -0.2
+    ],
+    [
+     "following the sudden death of the band is manager tony fletcher the chameleons disbanded",
+     -0.206
+    ],
+    [
+     "following the sudden death of the band is manager tony fletcher the camellians disbanded",
+     -0.236
+    ],
+    [
+     "following the sudden death of the bans manager tony fletcher the camelians disbanded",
+     -0.261
+    ],
+    [
+     "following the sudden death of the bands manager tony fletcher the camelians disbanded",
+     -0.265
+    ]
+   ],
+   "llm1": "following the sudden death of the band is manager tony fletcher the camelions disbanded",
+   "llm5": "following the sudden death of the band is manager tony fletcher the chameleons disbanded",
+   "adaptive": "following the sudden death of the band is manager tony fletcher the chameleons disbanded",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_104057",
+   "ref": "it was such a gradual movement that he found it only by noticing the dots",
+   "n": 3,
+   "nbest": [
+    [
+     "it was such a gradual movement that he founded only by noticing the dots",
+     -0.134
+    ],
+    [
+     "it was such a gradual movement that he found it only by noticing the dots",
+     -0.159
+    ],
+    [
+     "it was such a gravel movement that he found it only by noticing the dots",
+     -0.159
+    ],
+    [
+     "it was such a gravel movement that he founded only by noticing the dots",
+     -0.175
+    ],
+    [
+     "it was such a grapple movement that he founded only by noticing the dots",
+     -0.26
+    ]
+   ],
+   "llm1": "it was such a gradual movement that he only noticed it by noticing the dots",
+   "llm5": "it was such a gradual movement that he found it only by noticing the dots",
+   "adaptive": "it was such a gradual movement that he found it only by noticing the dots",
+   "wer_top1": 0.133,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_22040923",
+   "ref": "the building exterior is clad in queenston limestone and framed by glass and aluminum",
+   "n": 5,
+   "nbest": [
+    [
+     "the building exterior is clad in queenstone limestone and framed by glass and aluminum",
+     -0.339
+    ],
+    [
+     "the building exterior is clad in greenstone limestone and framed by glass and aluminum",
+     -0.385
+    ],
+    [
+     "the building exterior is clad in queenston limestone and framed by glass and aluminum",
+     -0.396
+    ],
+    [
+     "the building exterior is glad in queenstone limestone and framed by glass and aluminum",
+     -0.436
+    ],
+    [
+     "the building exterior is clad in queenstone limestone and frame by glass and aluminum",
+     -0.436
+    ]
+   ],
+   "llm1": "the building exterior is clad in queenstone limestone and framed by glass and aluminum",
+   "llm5": "the building exterior is clad in queenston limestone and framed by glass and aluminum",
+   "adaptive": "the building exterior is clad in queenston limestone and framed by glass and aluminum",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_20540393",
+   "ref": "he subsequently moved to the newly industrialized taff valley near to pontypridd",
+   "n": 5,
+   "nbest": [
+    [
+     "he subsequently moved to the newly industrialized taff valley near to pontiprief",
+     -0.547
+    ],
+    [
+     "he subsequently moved to the newly industrialized taff valley near to ponte prif",
+     -0.551
+    ],
+    [
+     "he subsequently moved to the newly industrialized taff valley near ponte prif",
+     -0.553
+    ],
+    [
+     "he subsequently moved to the newly industrialized taff valley near ponte prief",
+     -0.566
+    ],
+    [
+     "he subsequently moved to the newly interested surilized taff valley near to pontiprief",
+     -0.569
+    ]
+   ],
+   "llm1": "he subsequently moved to the newly industrialized taff valley near to pontypridd",
+   "llm5": "he subsequently moved to the newly industrialized taff valley near to pontypridd",
+   "adaptive": "he subsequently moved to the newly industrialized taff valley near to pontypridd",
+   "wer_top1": 0.083,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18747864",
+   "ref": "their homomorphisms correspond to invariant differential operators over flag manifolds",
+   "n": 4,
+   "nbest": [
+    [
+     "there homomorphisms correspond to invariant differential operators over flag manifolds",
+     -0.263
+    ],
+    [
+     "there homomorphisms correspond to invariant differential operators or flag manifolds",
+     -0.313
+    ],
+    [
+     "their homomorphisms correspond to invariant differential operators over flag manifolds",
+     -0.323
+    ],
+    [
+     "there are homomorphisms correspond to invariant differential operators over flag manifolds",
+     -0.363
+    ],
+    [
+     "there homo morphisms correspond to invariant differential operators over flag manifolds",
+     -0.37
+    ]
+   ],
+   "llm1": "their homomorphisms correspond to invariant differential operators over flag manifolds",
+   "llm5": "their homomorphisms correspond to invariant differential operators over flag manifolds",
+   "adaptive": "their homomorphisms correspond to invariant differential operators over flag manifolds",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_639964",
+   "ref": "i had the everyone has gary busey is teeth dream again",
+   "n": 5,
+   "nbest": [
+    [
+     "i had the everyone has gary busy is teeth dream again",
+     -0.373
+    ],
+    [
+     "i had the everyone has gary pussy is teeth dream again",
+     -0.401
+    ],
+    [
+     "i had the everyone has gary buchie is teeth dream again",
+     -0.436
+    ],
+    [
+     "i had the everyone has gary buchi is teeth dream again",
+     -0.451
+    ],
+    [
+     "i had the everyone has gary puci is teeth dream again",
+     -0.455
+    ]
+   ],
+   "llm1": "i had the everyone has gary busy is teeth dream again",
+   "llm5": "i had the everyone has gary busey is teeth dream again",
+   "adaptive": "i had the everyone has gary busey is teeth dream again",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_17932246",
+   "ref": "a clean neck means a neat collar",
+   "n": 4,
+   "nbest": [
+    [
+     "a clean neck means a neat car",
+     -0.321
+    ],
+    [
+     "a clean neck means a neat collar",
+     -0.335
+    ],
+    [
+     "a clean neck means a neat color",
+     -0.337
+    ],
+    [
+     "a clean neck means a knee collar",
+     -0.451
+    ],
+    [
+     "a clean neck means a neat corner",
+     -0.461
+    ]
+   ],
+   "llm1": "a clean neck means a neat car",
+   "llm5": "a clean neck means a neat collar",
+   "adaptive": "a clean neck means a neat collar",
+   "wer_top1": 0.143,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_25033184",
+   "ref": "the island was still frequented by american whalers",
+   "n": 4,
+   "nbest": [
+    [
+     "the island was still frequented by american wireless",
+     -0.292
+    ],
+    [
+     "the island was still frequented by american winers",
+     -0.472
+    ],
+    [
+     "the island was still frequented by american whalers",
+     -0.496
+    ],
+    [
+     "the island was still frequented by american whales",
+     -0.518
+    ],
+    [
+     "the island is still frequented by american wireless",
+     -0.537
+    ]
+   ],
+   "llm1": "the island was still frequented by american whalers",
+   "llm5": "the island was still frequented by american whalers",
+   "adaptive": "the island was still frequented by american whalers",
+   "wer_top1": 0.125,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_36074489",
+   "ref": "sniping and naval artillery were used to harass the defenders and deny them sleep",
+   "n": 3,
+   "nbest": [
+    [
+     "snipping and naval artillery were used to harass the defenders and deny them sleep",
+     -0.165
+    ],
+    [
+     "sniping and naval artillery were used to harass the defenders and deny them sleep",
+     -0.188
+    ],
+    [
+     "sniping and navel artillery were used to harass the defenders and deny them sleep",
+     -0.243
+    ],
+    [
+     "snipping in naval artillery were used to harass the defenders and deny them sleep",
+     -0.268
+    ],
+    [
+     "sniping in naval artillery were used to harass the defenders and deny them sleep",
+     -0.27
+    ]
+   ],
+   "llm1": "sniping and naval artillery were used to harass the defenders and deny them sleep",
+   "llm5": "sniping and naval artillery were used to harass the defenders and deny them sleep",
+   "adaptive": "sniping and naval artillery were used to harass the defenders and deny them sleep",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_20203122",
+   "ref": "she rejoined the team when grace invited her on a mission without batman is approval",
+   "n": 3,
+   "nbest": [
+    [
+     "she rejoined the team when grace invited her on mission without batman is approval",
+     -0.201
+    ],
+    [
+     "she rejoined the team when grace invited her on admission without batman is approval",
+     -0.278
+    ],
+    [
+     "she rejoined the team when grace invited her on a mission without batman is approval",
+     -0.298
+    ],
+    [
+     "she rejoined the team when grace invited her animation without batman is approval",
+     -0.331
+    ],
+    [
+     "she rejoined the team when grace invited her own mission without batman is approval",
+     -0.367
+    ]
+   ],
+   "llm1": "she rejoined the team when grace invited her on mission without batman is approval",
+   "llm5": "she rejoined the team when grace invited her on a mission without batman is approval",
+   "adaptive": "she rejoined the team when grace invited her on a mission without batman is approval",
+   "wer_top1": 0.067,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_31473965",
+   "ref": "slave labor in these areas made the black population grow slowly",
+   "n": 3,
+   "nbest": [
+    [
+     "slave labor in these areas made to black population grow slowly",
+     -0.198
+    ],
+    [
+     "slave labor in these areas made to black population grows slowly",
+     -0.271
+    ],
+    [
+     "slay flavor in these areas made to black population grow slowly",
+     -0.298
+    ],
+    [
+     "slave labor and these areas made to black population grow slowly",
+     -0.337
+    ],
+    [
+     "slave label in these areas made to black population grow slowly",
+     -0.36
+    ]
+   ],
+   "llm1": "slave labor in these areas made the black population grow slowly",
+   "llm5": "slave labor in these areas made the black population grow slowly",
+   "adaptive": "slave labor in these areas made the black population grow slowly",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18528651",
+   "ref": "i had a continental breakfast",
+   "n": 3,
+   "nbest": [
+    [
+     "i had a continental breakfest",
+     -0.267
+    ],
+    [
+     "i had a continental breakfast",
+     -0.289
+    ],
+    [
+     "i had a continental break fest",
+     -0.338
+    ],
+    [
+     "i had a continental brake vest",
+     -0.536
+    ],
+    [
+     "i had a continental break fast",
+     -0.642
+    ]
+   ],
+   "llm1": "i had a continental breakfast",
+   "llm5": "i had a continental breakfast",
+   "adaptive": "i had a continental breakfast",
+   "wer_top1": 0.2,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_23346292",
+   "ref": "nathaniel brent was the president of the visitors",
+   "n": 4,
+   "nbest": [
+    [
+     "nathaniel brandt was the president of the visitors",
+     -0.288
+    ],
+    [
+     "netanyahu brand was the president of the visitors",
+     -0.397
+    ],
+    [
+     "nathaniel brent was the president of the visitors",
+     -0.458
+    ],
+    [
+     "nathaniel brand was the president of the visitors",
+     -0.536
+    ],
+    [
+     "nathaniel brandt was president of the visitors",
+     -0.586
+    ]
+   ],
+   "llm1": "nathaniel brandt was the president of the visitors",
+   "llm5": "nathaniel brent was the president of the visitors",
+   "adaptive": "nathaniel brent was the president of the visitors",
+   "wer_top1": 0.125,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_637925",
+   "ref": "the onest rule of do not fight club is let us talk about it",
+   "n": 4,
+   "nbest": [
+    [
+     "the onest rule of do not fight club let us talk about it",
+     -0.245
+    ],
+    [
+     "the onest rule of do not fight club is let us talk about it",
+     -0.319
+    ],
+    [
+     "onest rule of do not fight club let us talk about it",
+     -0.337
+    ],
+    [
+     "onest roll of do not fight club let us talk about it",
+     -0.417
+    ],
+    [
+     "the onest roll of do not fight club is let us talk about it",
+     -0.455
+    ]
+   ],
+   "llm1": "the onest rule of do not fight club let us talk about it",
+   "llm5": "the onest rule of do not fight club is let us talk about it",
+   "adaptive": "the onest rule of do not fight club is let us talk about it",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19690781",
+   "ref": "this suggests an important biological role for this protein",
+   "n": 4,
+   "nbest": [
+    [
+     "this suggests quote an important biological role for this protein unquote",
+     -0.22
+    ],
+    [
+     "this suggests quote an important biological role for this protein",
+     -0.23
+    ],
+    [
+     "this suggests quote an important biological role for this protein quote",
+     -0.266
+    ],
+    [
+     "this suggests quote an important biological role for this protein and quote",
+     -0.284
+    ],
+    [
+     "this suggests quote an important biological role for this protein end quote",
+     -0.341
+    ]
+   ],
+   "llm1": "this suggests a an important biological role for this protein unquote",
+   "llm5": "this suggests an important biological role for this protein",
+   "adaptive": "this suggests an important biological role for this protein",
+   "wer_top1": 0.222,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_33385689",
+   "ref": "all music is composed and arranged by tetsuya komuro",
+   "n": 4,
+   "nbest": [
+    [
+     "all music is composed and arranged by tetsuya kumiro",
+     -0.256
+    ],
+    [
+     "all music is composed and arranged by tetsuya kumuro",
+     -0.269
+    ],
+    [
+     "all music is composed and arranged by tetsuya kumero",
+     -0.299
+    ],
+    [
+     "all music is composed and arranged by tetsuya komuro",
+     -0.318
+    ],
+    [
+     "all music is composed and arranged by tatsuya kumiro",
+     -0.33
+    ]
+   ],
+   "llm1": "all music is composed and arranged by tetsuya komuro",
+   "llm5": "all music is composed and arranged by tetsuya komuro",
+   "adaptive": "all music is composed and arranged by tetsuya komuro",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18411444",
+   "ref": "my niece really loves her ballet classes",
+   "n": 4,
+   "nbest": [
+    [
+     "minus really loads of valid classes",
+     -0.47
+    ],
+    [
+     "my niece really loves her ballet classes",
+     -0.588
+    ],
+    [
+     "mine is really loads of valid classes",
+     -0.591
+    ],
+    [
+     "my niece really loves her balanced classes",
+     -0.695
+    ],
+    [
+     "my niece really loves her valid classes",
+     -0.726
+    ]
+   ],
+   "llm1": "minus really loads of valid classes",
+   "llm5": "my niece really loves her ballet classes",
+   "adaptive": "my niece really loves her ballet classes",
+   "wer_top1": 0.714,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_20448175",
+   "ref": "he sang for the band hotshot both before and after singing for danger danger",
+   "n": 3,
+   "nbest": [
+    [
+     "he sang for the band hot shot both before and after singing for a danger danger",
+     -0.191
+    ],
+    [
+     "he sang for the band hotshot both before and after singing for a danger danger",
+     -0.257
+    ],
+    [
+     "he sang for the band hot shot both before and after singing for danger danger",
+     -0.257
+    ],
+    [
+     "he sang for the band hot shot both before and after singing for a dangerous danger",
+     -0.322
+    ],
+    [
+     "he sank for the band hot shot both before and after singing for a danger danger",
+     -0.326
+    ]
+   ],
+   "llm1": "he sang for the band hot shot both before and after singing for danger danger",
+   "llm5": "he sang for the band hotshot both before and after singing for danger danger",
+   "adaptive": "he sang for the band hotshot both before and after singing for danger danger",
+   "wer_top1": 0.214,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_27574572",
+   "ref": "mizithra can be salt dried to produce a mature salty cheese",
+   "n": 5,
+   "nbest": [
+    [
+     "mesitra can be salt dried to produce a mature salty cheese",
+     -0.288
+    ],
+    [
+     "mazitra can be salt dried to produce a mature salty cheese",
+     -0.315
+    ],
+    [
+     "misitra can be salt dried to produce a mature salty cheese",
+     -0.318
+    ],
+    [
+     "mazithra can be salt dried to produce a mature salty cheese",
+     -0.322
+    ],
+    [
+     "mizzithra can be salt dried to produce a mature salty cheese",
+     -0.334
+    ]
+   ],
+   "llm1": "mozzarella can be salted dried to produce a mature salty cheese",
+   "llm5": "mizithra can be salt dried to produce a mature salty cheese",
+   "adaptive": "mizithra can be salt dried to produce a mature salty cheese",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_162757",
+   "ref": "two ballerinas dancing with beautiful pillars and building in background",
+   "n": 3,
+   "nbest": [
+    [
+     "two ballerinas dancing with beautiful pillars and building and background",
+     -0.192
+    ],
+    [
+     "two ballerinas dancing with beautiful pillars and building in background",
+     -0.226
+    ],
+    [
+     "two ball arenas dancing with beautiful pillars and building and background",
+     -0.253
+    ],
+    [
+     "two ball arenas dancing with beautiful pillars and building in background",
+     -0.29
+    ],
+    [
+     "tube ball arenas dancing with beautiful pillars and building and background",
+     -0.417
+    ]
+   ],
+   "llm1": "two ballerinas dancing with beautiful pillars and background",
+   "llm5": "two ballerinas dancing with beautiful pillars and building in background",
+   "adaptive": "two ballerinas dancing with beautiful pillars and building in background",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  }
+ ],
+ "recovered with n=1 (LLM alone)": [
+  {
+   "id": "common_voice_en_18765280",
+   "ref": "it houses both houses of the congress of colombia",
+   "n": 1,
+   "nbest": [
+    [
+     "it houses both houses of the congress of columbia",
+     -0.05
+    ],
+    [
+     "it houses both houses of the congress of colombia",
+     -0.206
+    ],
+    [
+     "it houses both houses in the congress of columbia",
+     -0.716
+    ],
+    [
+     "it houses both houses at the congress of columbia",
+     -0.717
+    ],
+    [
+     "it houses both houses of the congress of columbia .",
+     -0.732
+    ]
+   ],
+   "llm1": "it houses both houses of the congress of colombia",
+   "llm5": "it houses both houses of the congress of colombia",
+   "adaptive": "it houses both houses of the congress of colombia",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_22197281",
+   "ref": "it also performed aerobatics when it re equipped with the lightning interceptor",
+   "n": 1,
+   "nbest": [
+    [
+     "it also performed an aerobatics when it re equipped with the lightning interceptor",
+     -0.118
+    ],
+    [
+     "it also performed at aerobatics when it re equipped with the lightning interceptor",
+     -0.189
+    ],
+    [
+     "it also performed an aerobatics when it reequipped with the lightning interceptor",
+     -0.214
+    ],
+    [
+     "it also performed an aerobatic when it re equipped with the lightning interceptor",
+     -0.258
+    ],
+    [
+     "it also performed an aerobatics when it re equipped with a lightning interceptor",
+     -0.264
+    ]
+   ],
+   "llm1": "it also performed aerobatics when it re equipped with the lightning interceptor",
+   "llm5": "it also performed aerobatics when it re equipped with the lightning interceptor",
+   "adaptive": "it also performed aerobatics when it re equipped with the lightning interceptor",
+   "wer_top1": 0.083,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_30421922",
+   "ref": "residents sheltered in more substantial stone buildings as the timber houses were razed",
+   "n": 1,
+   "nbest": [
+    [
+     "residents sheltered in more substantial stone buildings as the timber houses were raised",
+     -0.038
+    ],
+    [
+     "residents sheltered in more substantial stone buildings as timber houses were raised",
+     -0.228
+    ],
+    [
+     "residence sheltered in more substantial stone buildings as the timber houses were raised",
+     -0.271
+    ],
+    [
+     "residents sheltered in more substantial stone buildings as the timberhouses were raised",
+     -0.276
+    ],
+    [
+     "residents sheltered in more substantial stone building as the timber houses were raised",
+     -0.363
+    ]
+   ],
+   "llm1": "residents sheltered in more substantial stone buildings as the timber houses were razed",
+   "llm5": "residents sheltered in more substantial stone buildings as the timber houses were razed",
+   "adaptive": "residents sheltered in more substantial stone buildings as the timber houses were razed",
+   "wer_top1": 0.077,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18796655",
+   "ref": "basic training was not as rigorous as that experienced by most servicemen",
+   "n": 1,
+   "nbest": [
+    [
+     "basic training was not as rigorous as that experience by most servicemen",
+     -0.061
+    ],
+    [
+     "basic training was not as rigorous as that experience by most service men",
+     -0.173
+    ],
+    [
+     "basic training was not as rigorous as that experienced by most servicemen",
+     -0.184
+    ],
+    [
+     "basic training was not as rigorous as that experienced by most service men",
+     -0.315
+    ],
+    [
+     "basic training was not as rigorous as that experience by most surface men",
+     -0.444
+    ]
+   ],
+   "llm1": "basic training was not as rigorous as that experienced by most servicemen",
+   "llm5": "basic training was not as rigorous as that experienced by most servicemen",
+   "adaptive": "basic training was not as rigorous as that experienced by most servicemen",
+   "wer_top1": 0.083,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_32399597",
+   "ref": "this introductory textbook takes an interdisciplinary approach to european studies",
+   "n": 1,
+   "nbest": [
+    [
+     "this introductory text book takes an interdisciplinary approach to european studies",
+     -0.059
+    ],
+    [
+     "this introductory textbook takes an interdisciplinary approach to european studies",
+     -0.227
+    ],
+    [
+     "this introductory text book takes an interdisciplinary approach to europeans studies",
+     -0.375
+    ],
+    [
+     "this introductory text box takes an interdisciplinary approach to european studies",
+     -0.378
+    ],
+    [
+     "this introductory textbox takes an interdisciplinary approach to european studies",
+     -0.45
+    ]
+   ],
+   "llm1": "this introductory textbook takes an interdisciplinary approach to european studies",
+   "llm5": "this introductory textbook takes an interdisciplinary approach to european studies",
+   "adaptive": "this introductory textbook takes an interdisciplinary approach to european studies",
+   "wer_top1": 0.2,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_23601832",
+   "ref": "he was a self taught guitarist",
+   "n": 1,
+   "nbest": [
+    [
+     "he was a self talk guitarist",
+     -0.18
+    ],
+    [
+     "he was a self taught guitarist",
+     -0.366
+    ],
+    [
+     "he was the self talk guitarist",
+     -0.639
+    ],
+    [
+     "he was a self talked guitarist",
+     -0.648
+    ],
+    [
+     "he was a self top guitarist",
+     -0.76
+    ]
+   ],
+   "llm1": "he was a self taught guitarist",
+   "llm5": "he was a self taught guitarist",
+   "adaptive": "he was a self taught guitarist",
+   "wer_top1": 0.167,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19366287",
+   "ref": "after leaving the senate anderson remained active in politics",
+   "n": 1,
+   "nbest": [
+    [
+     "after leaving the senate anderson remain active in politics",
+     -0.108
+    ],
+    [
+     "after leaving the senate anderson remained active in politics",
+     -0.175
+    ],
+    [
+     "after leaving the senate anderson remains active in politics",
+     -0.289
+    ],
+    [
+     "after leaving the senate anderson remaining active in politics",
+     -0.543
+    ],
+    [
+     "after leaving the senate andersen remain active in politics",
+     -0.565
+    ]
+   ],
+   "llm1": "after leaving the senate anderson remained active in politics",
+   "llm5": "after leaving the senate anderson remained active in politics",
+   "adaptive": "after leaving the senate anderson remained active in politics",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_22178291",
+   "ref": "the cars used in the race of champions vary from year to year",
+   "n": 1,
+   "nbest": [
+    [
+     "the cars you used in the race of champions vary from year to year",
+     -0.097
+    ],
+    [
+     "the cars used in the race of champions vary from year to year",
+     -0.133
+    ],
+    [
+     "the car is used in the race of champions very from year to year",
+     -0.264
+    ],
+    [
+     "the cars you used and the race of champions vary from year to year",
+     -0.269
+    ],
+    [
+     "the cars you use in the race of champions vary from year to year",
+     -0.28
+    ]
+   ],
+   "llm1": "the cars used in the race of champions vary from year to year",
+   "llm5": "the cars used in the race of champions vary from year to year",
+   "adaptive": "the cars used in the race of champions vary from year to year",
+   "wer_top1": 0.077,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19370450",
+   "ref": "the album is release however came with a catch",
+   "n": 1,
+   "nbest": [
+    [
+     "the albums release however came with a catch",
+     -0.119
+    ],
+    [
+     "the albums released however came with a catch",
+     -0.306
+    ],
+    [
+     "the albums release however came with the catch",
+     -0.328
+    ],
+    [
+     "the album is release however came with a catch",
+     -0.417
+    ],
+    [
+     "the albums release however came with catch",
+     -0.585
+    ]
+   ],
+   "llm1": "the album is release however came with a catch",
+   "llm5": "the album is release however came with a catch",
+   "adaptive": "the album is release however came with a catch",
+   "wer_top1": 0.222,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18793921",
+   "ref": "it is considered perhaps the most prestigious record in all of cycling",
+   "n": 1,
+   "nbest": [
+    [
+     "it is considered perhaps the most prestigious record in all of cycle",
+     -0.163
+    ],
+    [
+     "if it is considered perhaps the most prestigious record in all of cycle",
+     -0.343
+    ],
+    [
+     "it is considered perhaps the most prestigious record in all of psycho",
+     -0.391
+    ],
+    [
+     "this is considered perhaps the most prestigious record in all of cycle",
+     -0.394
+    ],
+    [
+     "if this consider perhaps the most prestigious record in all of cycle",
+     -0.397
+    ]
+   ],
+   "llm1": "it is considered perhaps the most prestigious record in all of cycling",
+   "llm5": "it is considered perhaps the most prestigious record in all of cycling",
+   "adaptive": "it is considered perhaps the most prestigious record in all of cycling",
+   "wer_top1": 0.083,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_19196133",
+   "ref": "tripp was a songwriter",
+   "n": 1,
+   "nbest": [
+    [
+     "trip was a songwriter",
+     -0.135
+    ],
+    [
+     "the trip was a songwriter",
+     -0.583
+    ],
+    [
+     "tripp was a songwriter",
+     -0.666
+    ],
+    [
+     "tripe was a songwriter",
+     -0.764
+    ],
+    [
+     "trip was a song writer",
+     -0.765
+    ]
+   ],
+   "llm1": "tripp was a songwriter",
+   "llm5": "tripp was a songwriter",
+   "adaptive": "tripp was a songwriter",
+   "wer_top1": 0.25,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_22028704",
+   "ref": "after much deliberation the woman notified the police in silkeborg",
+   "n": 1,
+   "nbest": [
+    [
+     "after much deliberation the woman notified the police in silkborg",
+     -0.137
+    ],
+    [
+     "after much deliberation the woman notified the police in silk borg",
+     -0.263
+    ],
+    [
+     "after much deliberation the woman notified the police in silkburg",
+     -0.302
+    ],
+    [
+     "after much deliberation the woman notified the police in silkberg",
+     -0.318
+    ],
+    [
+     "after much deliberation the woman notified the police in silkeborg",
+     -0.333
+    ]
+   ],
+   "llm1": "after much deliberation the woman notified the police in silkeborg",
+   "llm5": "after much deliberation the woman notified the police in silkeborg",
+   "adaptive": "after much deliberation the woman notified the police in silkeborg",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_22081424",
+   "ref": "all civil aviation activities and civil airports fall under the jurisdiction of the committee",
+   "n": 1,
+   "nbest": [
+    [
+     "all civil aviation activities and civil airport fall under the jurisdiction of the committee",
+     -0.137
+    ],
+    [
+     "all civil aviation activities and civil airports fall under the jurisdiction of the committee",
+     -0.376
+    ],
+    [
+     "all civil aviation activities and civil airport fall under the tradition of the committee",
+     -0.389
+    ],
+    [
+     "all civil evasion activities and civil airport fall under the jurisdiction of the committee",
+     -0.394
+    ],
+    [
+     "all civil aviation activities and civil airport fall under the jurisdiction of the community",
+     -0.413
+    ]
+   ],
+   "llm1": "all civil aviation activities and civil airports fall under the jurisdiction of the committee",
+   "llm5": "all civil aviation activities and civil airports fall under the jurisdiction of the committee",
+   "adaptive": "all civil aviation activities and civil airports fall under the jurisdiction of the committee",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_164751",
+   "ref": "he was not able to find words for his feelings",
+   "n": 1,
+   "nbest": [
+    [
+     "he was not able to find words or his feelings",
+     -0.078
+    ],
+    [
+     "he was not able to find words for his feelings",
+     -0.238
+    ],
+    [
+     "he is not able to find words or his feelings",
+     -0.3
+    ],
+    [
+     "he was not able to find words or feelings",
+     -0.315
+    ],
+    [
+     "he has not able to find words or his feelings",
+     -0.401
+    ]
+   ],
+   "llm1": "he was not able to find words for his feelings",
+   "llm5": "he was not able to find words for his feelings",
+   "adaptive": "he was not able to find words for his feelings",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_27650147",
+   "ref": "judgmental evaluations are the most commonly used with a large variety of evaluation methods",
+   "n": 1,
+   "nbest": [
+    [
+     "judgemental evaluations are the most commonly used with a large variety of evaluation methods",
+     -0.143
+    ],
+    [
+     "judge mental evaluations are the most commonly used with a large variety of evaluation methods",
+     -0.221
+    ],
+    [
+     "judgmental evaluations are the most commonly used with a large variety of evaluation methods",
+     -0.272
+    ],
+    [
+     "vegetmental evaluations are the most commonly used with a large variety of evaluation methods",
+     -0.315
+    ],
+    [
+     "genmental evaluations are the most commonly used with a large variety of evaluation methods",
+     -0.323
+    ]
+   ],
+   "llm1": "judgmental evaluations are the most commonly used with a large variety of evaluation methods",
+   "llm5": "judgmental evaluations are the most commonly used with a large variety of evaluation methods",
+   "adaptive": "judgmental evaluations are the most commonly used with a large variety of evaluation methods",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18101178",
+   "ref": "their venom is however not deadly to humans",
+   "n": 1,
+   "nbest": [
+    [
+     "their venom is however not deadly humans",
+     -0.095
+    ],
+    [
+     "their venom is however not deadly humans .",
+     -0.63
+    ],
+    [
+     "their venom however is not deadly humans",
+     -0.633
+    ],
+    [
+     "there venom is however not deadly humans",
+     -0.639
+    ],
+    [
+     "their venom is however not deeply humans",
+     -0.651
+    ]
+   ],
+   "llm1": "their venom is however not deadly to humans",
+   "llm5": "their venom is however not deadly to humans",
+   "adaptive": "their venom is however not deadly to humans",
+   "wer_top1": 0.125,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_25219030",
+   "ref": "the site also houses five large glasshouses used for plant and aquatic research",
+   "n": 1,
+   "nbest": [
+    [
+     "the site also houses five large glass houses used for plant and aquatic research",
+     -0.081
+    ],
+    [
+     "the site also houses five large glasshouses used for plant and aquatic research",
+     -0.215
+    ],
+    [
+     "the site also houses five large glass houses used for plant aquatic research",
+     -0.285
+    ],
+    [
+     "the site also houses five large glass houses used for plant in aquatic research",
+     -0.329
+    ],
+    [
+     "the saint also houses five large glass houses used for plant and aquatic research",
+     -0.376
+    ]
+   ],
+   "llm1": "the site also houses five large glasshouses used for plant and aquatic research",
+   "llm5": "the site also houses five large glasshouses used for plant and aquatic research",
+   "adaptive": "the site also houses five large glasshouses used for plant and aquatic research",
+   "wer_top1": 0.154,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_174127",
+   "ref": "can i help you asked the man behind the window",
+   "n": 1,
+   "nbest": [
+    [
+     "can i help you ask the man behind the window",
+     -0.119
+    ],
+    [
+     "can i help you as the man behind the window",
+     -0.268
+    ],
+    [
+     "can i help you asked the man behind the window",
+     -0.537
+    ],
+    [
+     "can i help you ass the man behind the window",
+     -0.568
+    ],
+    [
+     "can i help you asks the man behind the window",
+     -0.592
+    ]
+   ],
+   "llm1": "can i help you asked the man behind the window",
+   "llm5": "can i help you asked the man behind the window",
+   "adaptive": "can i help you asked the man behind the window",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_27257126",
+   "ref": "it has a rufous tail with a black tip",
+   "n": 1,
+   "nbest": [
+    [
+     "it has a roofish tail with a black tip",
+     -0.118
+    ],
+    [
+     "it has a roofless tail with a black tip",
+     -0.257
+    ],
+    [
+     "it has a roofist tail with a black tip",
+     -0.318
+    ],
+    [
+     "it has a roofish tail with the black tip",
+     -0.32
+    ],
+    [
+     "it has a roofed tail with a black tip",
+     -0.343
+    ]
+   ],
+   "llm1": "it has a rufous tail with a black tip",
+   "llm5": "it has a rufous tail with a black tip",
+   "adaptive": "it has a rufous tail with a black tip",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_28094988",
+   "ref": "the release had them touring as support act for mercyful fate",
+   "n": 1,
+   "nbest": [
+    [
+     "the release had them touring as support act for merciful fate",
+     -0.068
+    ],
+    [
+     "the release had them touring a support act for merciful fate",
+     -0.242
+    ],
+    [
+     "the release had them touring as a support act for merciful fate",
+     -0.349
+    ],
+    [
+     "the release had them touring as support act for merciful faith",
+     -0.393
+    ],
+    [
+     "the release had been touring as support act for merciful fate",
+     -0.437
+    ]
+   ],
+   "llm1": "the release had them touring as support act for mercyful fate",
+   "llm5": "the release had them touring as support act for merciful fate",
+   "adaptive": "the release had them touring as support act for mercyful fate",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_27771562",
+   "ref": "these boys were all bachelors",
+   "n": 1,
+   "nbest": [
+    [
+     "these boys were all bachelor is",
+     -0.171
+    ],
+    [
+     "these boys were all bachelors",
+     -0.56
+    ],
+    [
+     "these boys are all bachelor is",
+     -0.708
+    ],
+    [
+     "these boys were all bachelor",
+     -0.838
+    ],
+    [
+     "these boys were all bachelor is .",
+     -0.86
+    ]
+   ],
+   "llm1": "these boys were all bachelors",
+   "llm5": "these boys were all bachelors",
+   "adaptive": "these boys were all bachelors",
+   "wer_top1": 0.4,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_18165468",
+   "ref": "a problem shared is a problem halved",
+   "n": 1,
+   "nbest": [
+    [
+     "a problem shared is a problem had",
+     -0.062
+    ],
+    [
+     "a problem shared as a problem had",
+     -0.429
+    ],
+    [
+     "a problem shared is a problem has",
+     -0.496
+    ],
+    [
+     "a problem shared is i problem had",
+     -0.535
+    ],
+    [
+     "a problem shared is a problem ahead",
+     -0.569
+    ]
+   ],
+   "llm1": "a problem shared is a problem halved",
+   "llm5": "a problem shared is a problem halved",
+   "adaptive": "a problem shared is a problem halved",
+   "wer_top1": 0.143,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_23726996",
+   "ref": "it asked the united states supreme court to reverse the ninth circuit is decision",
+   "n": 1,
+   "nbest": [
+    [
+     "it asked the united states supreme court to reverse the nineth circuit is decision",
+     -0.108
+    ],
+    [
+     "it asked the united states supreme court to reverse the ninth circuit is decision",
+     -0.155
+    ],
+    [
+     "it asked the united states supreme court to reverse the ninth circus decision",
+     -0.173
+    ],
+    [
+     "it asked the united states supreme court to reverse the nineth circus decision",
+     -0.199
+    ],
+    [
+     "it asked the united states supreme court to reverse the nineth circuits decision",
+     -0.32
+    ]
+   ],
+   "llm1": "it asked the united states supreme court to reverse the ninth circuit is decision",
+   "llm5": "it asked the united states supreme court to reverse the ninth circuit is decision",
+   "adaptive": "it asked the united states supreme court to reverse the ninth circuit is decision",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_1205005",
+   "ref": "roaming endlessly around the park she wants to go home",
+   "n": 1,
+   "nbest": [
+    [
+     "rooming endlessly around the park she wants to go home",
+     -0.16
+    ],
+    [
+     "roaming endlessly around the park she wants to go home",
+     -0.255
+    ],
+    [
+     "ruming endlessly around the park she wants to go home",
+     -0.415
+    ],
+    [
+     "rumming endlessly around the park she wants to go home",
+     -0.458
+    ],
+    [
+     "roman endlessly around the park she wants to go home",
+     -0.466
+    ]
+   ],
+   "llm1": "roaming endlessly around the park she wants to go home",
+   "llm5": "roaming endlessly around the park she wants to go home",
+   "adaptive": "roaming endlessly around the park she wants to go home",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  },
+  {
+   "id": "common_voice_en_23650677",
+   "ref": "chip is later taken to the hospital in a helicopter",
+   "n": 1,
+   "nbest": [
+    [
+     "chip is later taken to the hospital in helicopter",
+     -0.124
+    ],
+    [
+     "chimp is later taken to the hospital in helicopter",
+     -0.442
+    ],
+    [
+     "the chip is later taken to the hospital in helicopter",
+     -0.468
+    ],
+    [
+     "chip has later taken to the hospital in helicopter",
+     -0.486
+    ],
+    [
+     "chip is later taken to the hospital in helicopters",
+     -0.508
+    ]
+   ],
+   "llm1": "chip is later taken to the hospital in a helicopter",
+   "llm5": "chimp is later taken to the hospital in a helicopter",
+   "adaptive": "chip is later taken to the hospital in a helicopter",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.0
+  }
+ ],
+ "broken by GER": [
+  {
+   "id": "common_voice_en_29662969",
+   "ref": "in february the burkina faso parliament was ruined during a military coup",
+   "n": 1,
+   "nbest": [
+    [
+     "in february the burkina faso parliament was ruined during a military coup",
+     -0.136
+    ],
+    [
+     "in february the berkina faso parliament was ruined during a military coup",
+     -0.273
+    ],
+    [
+     "in february the burkina faso parliament was ruins during a military coup",
+     -0.305
+    ],
+    [
+     "in february the burkina faso parlement was ruined during a military coup",
+     -0.334
+    ],
+    [
+     "in february the berquina faso parliament was ruined during a military coup",
+     -0.365
+    ]
+   ],
+   "llm1": "in february the burkina faso parliament was ruled during a military coup",
+   "llm5": "in february the burkina faso parliament was ruled during a military coup",
+   "adaptive": "in february the burkina faso parliament was ruled during a military coup",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.083
+  },
+  {
+   "id": "common_voice_en_17889768",
+   "ref": "the desk was firm on the shaky floor",
+   "n": 2,
+   "nbest": [
+    [
+     "the desk was firm on the shaky floor",
+     -0.228
+    ],
+    [
+     "the desk was on the shaky floor",
+     -0.487
+    ],
+    [
+     "the desk was found on the shaky floor",
+     -0.613
+    ],
+    [
+     "the desk with firm on the shaky floor",
+     -0.636
+    ],
+    [
+     "the desk was filmed on the shaky floor",
+     -0.667
+    ]
+   ],
+   "llm1": "the desk was firm on the shaky floor",
+   "llm5": "the desk was firm on the shaky floor",
+   "adaptive": "the desk was on the shaky floor",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.125
+  },
+  {
+   "id": "common_voice_en_22234646",
+   "ref": "kelly is the only one to start four consecutive super bowl games",
+   "n": 2,
+   "nbest": [
+    [
+     "kelly is the only one to start four consecutive super bowl games",
+     -0.138
+    ],
+    [
+     "kelly is the only one to start four consecutive superbowl games",
+     -0.188
+    ],
+    [
+     "kelly is the only one to start for consecutive super bowl games",
+     -0.234
+    ],
+    [
+     "kelly is the only one to start for consecutive superbowl games",
+     -0.285
+    ],
+    [
+     "kelley is the only one to start four consecutive super bowl games",
+     -0.367
+    ]
+   ],
+   "llm1": "kelly is the only one to start four consecutive super bowl games",
+   "llm5": "kelly is the only one to start four consecutive super bowls",
+   "adaptive": "kelly is the only one to start four consecutive super bowls",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.167
+  },
+  {
+   "id": "common_voice_en_27002380",
+   "ref": "many bird watchers visit at migration times",
+   "n": 2,
+   "nbest": [
+    [
+     "many bird watchers visit at migration times",
+     -0.209
+    ],
+    [
+     "many birdwatchers visit at migration times",
+     -0.295
+    ],
+    [
+     "many bird watchers visit at immigration times",
+     -0.549
+    ],
+    [
+     "many bird watches visit at migration times",
+     -0.592
+    ],
+    [
+     "many bird watchers visit out of migration times",
+     -0.614
+    ]
+   ],
+   "llm1": "many bird watchers visit at migration times",
+   "llm5": "many birdwatchers visit at migration times",
+   "adaptive": "many birdwatchers visit at migration times",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.286
+  },
+  {
+   "id": "common_voice_en_23370167",
+   "ref": "the cemetery parcel is and all but has been developed and sold for burials",
+   "n": 2,
+   "nbest": [
+    [
+     "the cemetery parcel is and all but has been developed and sold for burials",
+     -0.141
+    ],
+    [
+     "the cemetery parcel is an all but has been developed and sold for burials",
+     -0.143
+    ],
+    [
+     "the cemetery parcel is an all that has been developed and sold for burials",
+     -0.253
+    ],
+    [
+     "this cemetery parcel is an all but has been developed and sold for burials",
+     -0.283
+    ],
+    [
+     "this cemetery parcel is and all but has been developed and sold for burials",
+     -0.302
+    ]
+   ],
+   "llm1": "the cemetery parcels are and all but have been developed and sold for burials",
+   "llm5": "the cemetery parcels and all but have been developed and sold for burials",
+   "adaptive": "the cemetery parcels and all but have been developed and sold for burials",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.214
+  },
+  {
+   "id": "common_voice_en_25196214",
+   "ref": "he was both cautious and enthusiastic to work on superman returns",
+   "n": 1,
+   "nbest": [
+    [
+     "he was both cautious and enthusiastic to work on superman returns",
+     -0.102
+    ],
+    [
+     "he was both cautious and enthusiastic to work and superman returns",
+     -0.311
+    ],
+    [
+     "he was both cautious and enthusiastic to work in superman returns",
+     -0.319
+    ],
+    [
+     "he was both cautious and enthusiastic to warp and superman returns",
+     -0.334
+    ],
+    [
+     "he was both cautious and enthusiastic to warp on superman returns",
+     -0.34
+    ]
+   ],
+   "llm1": "he was both cautious and enthusiatic to work on superman returns",
+   "llm5": "he was both cautious and enthusiastic to work on superman returns",
+   "adaptive": "he was both cautious and enthusiatic to work on superman returns",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_28547794",
+   "ref": "each chapter reviews key films linked by profession and concludes with further viewing list",
+   "n": 2,
+   "nbest": [
+    [
+     "each chapter reviews key films linked by profession and concludes with further viewing list",
+     -0.087
+    ],
+    [
+     "each chapter reviews key films linked by profession and concludes with further viewing lists",
+     -0.088
+    ],
+    [
+     "each chapter reveals key films linked by profession and concludes with further viewing lists",
+     -0.294
+    ],
+    [
+     "each chapter reveals key films linked by profession and concludes with further viewing list",
+     -0.294
+    ],
+    [
+     "each chapter reviews keyfilms linked by profession and concludes with further viewing list",
+     -0.315
+    ]
+   ],
+   "llm1": "each chapter reviews key films linked by profession and concludes with a further viewing list",
+   "llm5": "each chapter reviews key films linked by profession and concludes with a further viewing list",
+   "adaptive": "each chapter reviews key films linked by profession and concludes with further viewing lists",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.071
+  },
+  {
+   "id": "common_voice_en_24942569",
+   "ref": "the dark bill is short and broad",
+   "n": 1,
+   "nbest": [
+    [
+     "the dark bill is short and broad",
+     -0.042
+    ],
+    [
+     "the dark pill is short and broad",
+     -0.647
+    ],
+    [
+     "that dark bill is short and broad",
+     -0.752
+    ],
+    [
+     "the darker bill is short and broad",
+     -0.779
+    ],
+    [
+     "the dark build is short and broad",
+     -0.785
+    ]
+   ],
+   "llm1": "the bill is short and broad",
+   "llm5": "the bill is short and broad",
+   "adaptive": "the bill is short and broad",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.143
+  },
+  {
+   "id": "common_voice_en_28947769",
+   "ref": "unofficially it is sometimes pronounced as if it were spelled spebsqua",
+   "n": 4,
+   "nbest": [
+    [
+     "unofficially it is sometimes pronounced as if it were spelled spebsqua",
+     -0.285
+    ],
+    [
+     "unofficially it is sometimes pronounced as if it were spelled spebsquah",
+     -0.304
+    ],
+    [
+     "unofficially it is sometimes pronounced as if it were spelled spebsquaw",
+     -0.328
+    ],
+    [
+     "unofficially it is sometimes pronounced as if it were spelled spebsquad",
+     -0.382
+    ],
+    [
+     "unofficially it is sometimes pronounced as if it were spelled spebsquwa",
+     -0.404
+    ]
+   ],
+   "llm1": "unofficially it is sometimes pronounced as if it were spelled squab",
+   "llm5": "unofficially it is sometimes pronounced as if it were spelled spewback",
+   "adaptive": "unofficially it is sometimes pronounced as if it were spelled spewback",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_23793888",
+   "ref": "many minor as containing minerals are known",
+   "n": 1,
+   "nbest": [
+    [
+     "many minor as containing minerals are known",
+     -0.11
+    ],
+    [
+     "many minor as containing middles are known",
+     -0.537
+    ],
+    [
+     "many minors as containing minerals are known",
+     -0.624
+    ],
+    [
+     "many mine are as containing minerals are known",
+     -0.651
+    ],
+    [
+     "many minor ash containing minerals are known",
+     -0.668
+    ]
+   ],
+   "llm1": "many mineral springs containing minerals are known",
+   "llm5": "many mineral springs containing minerals are known",
+   "adaptive": "many mineral springs containing minerals are known",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.286
+  },
+  {
+   "id": "common_voice_en_23706021",
+   "ref": "for this reason many desert and become apostates",
+   "n": 5,
+   "nbest": [
+    [
+     "for this reason many desert and become apostates",
+     -0.399
+    ],
+    [
+     "for this reason many dessert will become apostates",
+     -0.414
+    ],
+    [
+     "for this reason many desserts have become apostates",
+     -0.431
+    ],
+    [
+     "for this reason many desserts become apostates",
+     -0.446
+    ],
+    [
+     "for this reason many dessert and become apostates",
+     -0.474
+    ]
+   ],
+   "llm1": "for this reason many desert and become apostates",
+   "llm5": "for this reason many deserted and became apostates",
+   "adaptive": "for this reason many deserted and became apostates",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.25
+  },
+  {
+   "id": "common_voice_en_32265805",
+   "ref": "the team played its home games at bugle field in baltimore",
+   "n": 1,
+   "nbest": [
+    [
+     "the team played its home games at bugle field in baltimore",
+     -0.12
+    ],
+    [
+     "the team played its home games at buglefield in baltimore",
+     -0.159
+    ],
+    [
+     "the team played its home games at bugo field in baltimore",
+     -0.304
+    ],
+    [
+     "the team played its home games at hugo field in baltimore",
+     -0.374
+    ],
+    [
+     "the team played at home games at bugle field in baltimore",
+     -0.379
+    ]
+   ],
+   "llm1": "the team played its home games at baltimore",
+   "llm5": "the team played its home games at hugo field in baltimore",
+   "adaptive": "the team played its home games at baltimore",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.273
+  },
+  {
+   "id": "common_voice_en_17903960",
+   "ref": "truth is green bitter",
+   "n": 2,
+   "nbest": [
+    [
+     "truth is green bitter",
+     -0.233
+    ],
+    [
+     "truth is green better",
+     -0.34
+    ],
+    [
+     "truth is greenbitter",
+     -0.647
+    ],
+    [
+     "truth is greenbetter",
+     -0.896
+    ],
+    [
+     "truth is green bitters",
+     -0.949
+    ]
+   ],
+   "llm1": "truth is bitter",
+   "llm5": "truth is green bitter",
+   "adaptive": "truth is bitter",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.25
+  },
+  {
+   "id": "common_voice_en_18487826",
+   "ref": "david tim and sarah regularly perform jazz at the local bar",
+   "n": 2,
+   "nbest": [
+    [
+     "david tim and sarah regularly perform jazz at the local bar",
+     -0.178
+    ],
+    [
+     "david tim and sara regularly perform jazz at the local bar",
+     -0.304
+    ],
+    [
+     "david tim and sarah regularly performed jazz at the local bar",
+     -0.348
+    ],
+    [
+     "david tim insera regularly performed jazz at the local bar",
+     -0.36
+    ],
+    [
+     "david tim in sarah regularly performed jazz at the local bar",
+     -0.446
+    ]
+   ],
+   "llm1": "david tim and sarah regularly perform jazz at the local bar",
+   "llm5": "david tim and sara regularly performed jazz at the local bar",
+   "adaptive": "david tim and sara regularly perform jazz at the local bar",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_29293",
+   "ref": "must have been a kid",
+   "n": 2,
+   "nbest": [
+    [
+     "must have been a kid",
+     -0.233
+    ],
+    [
+     "must you be a kid",
+     -0.584
+    ],
+    [
+     "must have been a kit",
+     -0.677
+    ],
+    [
+     "must have been a hit",
+     -0.706
+    ],
+    [
+     "must be a kid",
+     -0.858
+    ]
+   ],
+   "llm1": "must have been a kid",
+   "llm5": "must have been a kid",
+   "adaptive": "must you be a kid",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.4
+  },
+  {
+   "id": "common_voice_en_17297204",
+   "ref": "the music stopped then catching the clowns mid step",
+   "n": 2,
+   "nbest": [
+    [
+     "the music stopped then catching the clowns mid step",
+     -0.164
+    ],
+    [
+     "the music stopped then catching the clown is mid step",
+     -0.179
+    ],
+    [
+     "the music stopped then catching the clown is midstep",
+     -0.257
+    ],
+    [
+     "the music stopped then catching the clowns midstep",
+     -0.293
+    ],
+    [
+     "the music stops then catching the clowns mid step",
+     -0.402
+    ]
+   ],
+   "llm1": "the music stopped then catching the clowns mid step",
+   "llm5": "the music stopped then catching the clown is mid step",
+   "adaptive": "the music stopped then catching the clown is mid step",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.222
+  },
+  {
+   "id": "common_voice_en_26028646",
+   "ref": "she was previously known under the name mandav nagar",
+   "n": 2,
+   "nbest": [
+    [
+     "she was previously known under the name mandav nagar",
+     -0.184
+    ],
+    [
+     "she was previously known under the name mandev nagar",
+     -0.233
+    ],
+    [
+     "she was previously known under the name mandev negor",
+     -0.325
+    ],
+    [
+     "she was previously known under the name mandav negor",
+     -0.373
+    ],
+    [
+     "she was previously known under the name mandav nagaur",
+     -0.396
+    ]
+   ],
+   "llm1": "she was previously known under the name mandaw nagar",
+   "llm5": "she was previously known under the name mandev nagar",
+   "adaptive": "she was previously known under the name mandev nagar",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_18739061",
+   "ref": "however foreshadowing only hints at a possible outcome within the confinement of a narrative",
+   "n": 1,
+   "nbest": [
+    [
+     "however foreshadowing only hints at a possible outcome within the confinement of a narrative",
+     -0.025
+    ],
+    [
+     "however foreshadowing only hints at possible outcome within the confinement of a narrative",
+     -0.25
+    ],
+    [
+     "however foreshattering only hints at a possible outcome within the confinement of a narrative",
+     -0.252
+    ],
+    [
+     "however foreshadowing only hints at a possible outcome within the confinement of a narrative .",
+     -0.26
+    ],
+    [
+     "however four shadowing only hints at a possible outcome within the confinement of a narrative",
+     -0.282
+    ]
+   ],
+   "llm1": "however foreshadowing only hints at a possible outcome within the confines of a narrative",
+   "llm5": "however foreshadowing only hints at a possible outcome within the confines of a narrative",
+   "adaptive": "however foreshadowing only hints at a possible outcome within the confines of a narrative",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.071
+  },
+  {
+   "id": "common_voice_en_17951546",
+   "ref": "eighteen months after the animal has been reported missing it was finally in its owner is arms again",
+   "n": 1,
+   "nbest": [
+    [
+     "eighteen months after the animal has been reported missing it was finally in its owner is arms again",
+     -0.102
+    ],
+    [
+     "eighteen months after the animal has been reported missing it was finally in its owners arms again",
+     -0.189
+    ],
+    [
+     "eighteen months after the hannibal has been reported missing it was finally in its owners arms again",
+     -0.257
+    ],
+    [
+     "eighteen months after the animal has been reported missing it was finally in its own arms again",
+     -0.271
+    ],
+    [
+     "eighteen months after the honorable has been reported missing it was finally in its owner is arms again",
+     -0.277
+    ]
+   ],
+   "llm1": "eighteen months after the animal had been reported missing it was finally in its owner is arms again",
+   "llm5": "eighteen months after the animal had been reported missing it was finally in its owner is arms again",
+   "adaptive": "eighteen months after the animal had been reported missing it was finally in its owner is arms again",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.056
+  },
+  {
+   "id": "common_voice_en_37869846",
+   "ref": "thomas mckenney was appointed as the onest head of the bureau",
+   "n": 2,
+   "nbest": [
+    [
+     "thomas mckenney was appointed as the onest head of the bureau",
+     -0.132
+    ],
+    [
+     "thomas mckenny was appointed as the onest head of the bureau",
+     -0.172
+    ],
+    [
+     "thomas mckinney was appointed as the onest head of the bureau",
+     -0.231
+    ],
+    [
+     "thomas mckenning was appointed as the onest head of the bureau",
+     -0.305
+    ],
+    [
+     "thomas mckennie was appointed as the onest head of the bureau",
+     -0.373
+    ]
+   ],
+   "llm1": "thomas mckenney was appointed as the onest head of the bureau",
+   "llm5": "thomas mckenney was appointed as the onest head of the bureau",
+   "adaptive": "thomas mckenny was appointed as the onest head of the bureau",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_18285782",
+   "ref": "do you have allergies",
+   "n": 4,
+   "nbest": [
+    [
+     "do you have allergies",
+     -0.28
+    ],
+    [
+     "do you have a alert cheese",
+     -0.585
+    ],
+    [
+     "do you have all our cheese",
+     -0.593
+    ],
+    [
+     "do you have alert cheese",
+     -0.626
+    ],
+    [
+     "do you have a lr cheese",
+     -0.637
+    ]
+   ],
+   "llm1": "do you have allergies",
+   "llm5": "do you have allergies",
+   "adaptive": "do you have almond cheese",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.5
+  },
+  {
+   "id": "common_voice_en_35778489",
+   "ref": "a youth left my class at the age of sixteen point five",
+   "n": 4,
+   "nbest": [
+    [
+     "a youth left my class at the age of sixteen point five",
+     -0.234
+    ],
+    [
+     "i youth left my class at the age of sixteen point five",
+     -0.249
+    ],
+    [
+     "i youth left my class at the age of sixteen and a half",
+     -0.339
+    ],
+    [
+     "a youth left my class at the age of sixteen and a half",
+     -0.363
+    ],
+    [
+     "you left my class at the age of sixteen and a half",
+     -0.387
+    ]
+   ],
+   "llm1": "a youth left my class at the age of sixteen point five",
+   "llm5": "he left my class at the age of sixteen and a half",
+   "adaptive": "a youth left my class at the age of sixteen and a half",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.25
+  },
+  {
+   "id": "common_voice_en_26738804",
+   "ref": "cybercity was a name of a leading danish internet service provider owned by telenor",
+   "n": 5,
+   "nbest": [
+    [
+     "cybercity was a name of a leading danish internet service provider owned by telenor",
+     -0.257
+    ],
+    [
+     "cybercity was a name of a leading danish internet service provider owned by telonore",
+     -0.278
+    ],
+    [
+     "cyber city was a name of a leading danish internet service provider owned by telenor",
+     -0.28
+    ],
+    [
+     "cyber city was a name of a leading danish internet service provider owned by telonore",
+     -0.29
+    ],
+    [
+     "cybercity was a name of a leading danish internet service provider owned by telenoir",
+     -0.291
+    ]
+   ],
+   "llm1": "cybercity was the name of a leading danish internet service provider owned by telenor",
+   "llm5": "cybercity was the name of a leading danish internet service provider owned by telenor",
+   "adaptive": "cybercity was the name of a leading danish internet service provider owned by telenor",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.071
+  },
+  {
+   "id": "common_voice_en_480813",
+   "ref": "no wise man ever wishes to be younger",
+   "n": 1,
+   "nbest": [
+    [
+     "no wise man ever wishes to be younger",
+     -0.071
+    ],
+    [
+     "no wise men ever wishes to be younger",
+     -0.399
+    ],
+    [
+     "know wise man ever wishes to be younger",
+     -0.526
+    ],
+    [
+     "novice man ever wishes to be younger",
+     -0.546
+    ],
+    [
+     "know wise men ever wishes to be younger",
+     -0.555
+    ]
+   ],
+   "llm1": "no wise man ever wished to be younger",
+   "llm5": "no wise man ever wishes to be younger",
+   "adaptive": "no wise man ever wished to be younger",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.125
+  },
+  {
+   "id": "common_voice_en_27512204",
+   "ref": "the single turbojet engine was fed by cheek intakes",
+   "n": 1,
+   "nbest": [
+    [
+     "the single turbojet engine was fed by cheek intakes",
+     -0.085
+    ],
+    [
+     "the single turbojet engine was fed by chic intakes",
+     -0.233
+    ],
+    [
+     "the single turbo jet engine was fed by cheek intakes",
+     -0.317
+    ],
+    [
+     "the single turbojet engine was fed by chick intakes",
+     -0.324
+    ],
+    [
+     "the single turbo jet engine was fed by chic intakes",
+     -0.464
+    ]
+   ],
+   "llm1": "the single turbojet engine was fed by chin intakes",
+   "llm5": "the single turbojet engine was fed by chin intakes",
+   "adaptive": "the single turbojet engine was fed by chin intakes",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_26259283",
+   "ref": "in autumn he returned to madrid making frequent trips to different places on high plateau",
+   "n": 3,
+   "nbest": [
+    [
+     "in autumn he returned to madrid making frequent trips to different places on high plateau",
+     -0.184
+    ],
+    [
+     "an autumn he returned to madrid making frequent trips to different places on high plateau",
+     -0.284
+    ],
+    [
+     "and autumn he returned to madrid making frequent trips to different places on high plateau",
+     -0.294
+    ],
+    [
+     "in autumn he returned to madrid making frequent trips to different places on haipato",
+     -0.317
+    ],
+    [
+     "an autumn here returned to madrid making frequent trips to different places on high plateau",
+     -0.33
+    ]
+   ],
+   "llm1": "in autumn he returned to madrid making frequent trips to different places on the high plateau",
+   "llm5": "in autumn he returned to madrid making frequent trips to different places on high plateau",
+   "adaptive": "in autumn he returned to madrid making frequent trips to different places on the high plateau",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.067
+  },
+  {
+   "id": "common_voice_en_17653274",
+   "ref": "why are gully covers round",
+   "n": 1,
+   "nbest": [
+    [
+     "why are gully covers round",
+     -0.155
+    ],
+    [
+     "why are gullycovers round",
+     -0.506
+    ],
+    [
+     "why are galley covers round",
+     -0.671
+    ],
+    [
+     "why are golly covers round",
+     -0.722
+    ],
+    [
+     "why are gullies covers round",
+     -0.724
+    ]
+   ],
+   "llm1": "why are gullies round",
+   "llm5": "why are gully covers round",
+   "adaptive": "why are gullies round",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.4
+  },
+  {
+   "id": "common_voice_en_20877096",
+   "ref": "the scene has no central leadership location or other organizational conventionals",
+   "n": 1,
+   "nbest": [
+    [
+     "the scene has no central leadership location or other organizational conventionals",
+     -0.133
+    ],
+    [
+     "the scene has no central leadership location or other organizational conventions",
+     -0.2
+    ],
+    [
+     "the scene has no central leadership location or other organizational",
+     -0.338
+    ],
+    [
+     "this scene has no central leadership location or other organizational conventionals",
+     -0.358
+    ],
+    [
+     "the scene has no central leadership location or other organizational conventional",
+     -0.417
+    ]
+   ],
+   "llm1": "the scene has no central leadership location or other organizational conventions",
+   "llm5": "the scene has no central leadership location or other organizational conventions",
+   "adaptive": "the scene has no central leadership location or other organizational conventions",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_19131461",
+   "ref": "the cyclic trimer is called melamine",
+   "n": 2,
+   "nbest": [
+    [
+     "the cyclic trimer is called melamine",
+     -0.17
+    ],
+    [
+     "the cyclic trimmer is called melamine",
+     -0.295
+    ],
+    [
+     "the sicklic trimer is called melamine",
+     -0.366
+    ],
+    [
+     "the sicklic trimmer is called melamine",
+     -0.433
+    ],
+    [
+     "the cyclic trimer is called melanin",
+     -0.439
+    ]
+   ],
+   "llm1": "the cyclic trimer is called melamine",
+   "llm5": "the cyclic trimmer is called melamine",
+   "adaptive": "the cyclic trimmer is called melamine",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.167
+  },
+  {
+   "id": "common_voice_en_23929938",
+   "ref": "an online board can serve the same purpose as a physical bulletin board",
+   "n": 1,
+   "nbest": [
+    [
+     "an online board can serve the same purpose as a physical bulletin board",
+     -0.056
+    ],
+    [
+     "and online board can serve the same purpose as a physical bulletin board",
+     -0.174
+    ],
+    [
+     "an online board can serve the same purpose as a physical bullet tin board",
+     -0.217
+    ],
+    [
+     "an online board can serve the same purpose as a physical bullet in board",
+     -0.262
+    ],
+    [
+     "and online board can serve the same purpose as a physical bullet tin board",
+     -0.324
+    ]
+   ],
+   "llm1": "an online bulletin board can serve the same purpose as a physical bulletin board",
+   "llm5": "an online board can serve the same purpose as a physical bulletin board",
+   "adaptive": "an online bulletin board can serve the same purpose as a physical bulletin board",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.077
+  },
+  {
+   "id": "common_voice_en_34989111",
+   "ref": "by the mid thirtys francis was one of the highest paid people in the united states",
+   "n": 3,
+   "nbest": [
+    [
+     "by the mid thirtys francis was one of the highest paid people in the united states",
+     -0.175
+    ],
+    [
+     "by the mid thirtys france was one of the highest paid people in the united states",
+     -0.21
+    ],
+    [
+     "by the mid thirty is francis was one of the highest paid people in the united states",
+     -0.27
+    ],
+    [
+     "by the mid thirtys frances was one of the highest paid people in the united states",
+     -0.286
+    ],
+    [
+     "by the mid thirtyth france was one of the highest paid people in the united states",
+     -0.293
+    ]
+   ],
+   "llm1": "by the mid thirtys francis was one of the highest paid people in the united states",
+   "llm5": "by the mid thirties francis was one of the highest paid people in the united states",
+   "adaptive": "by the mid thirties francis was one of the highest paid people in the united states",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.062
+  },
+  {
+   "id": "common_voice_en_27989562",
+   "ref": "the area is renowned for its wildflowers",
+   "n": 2,
+   "nbest": [
+    [
+     "the area is renowned for its wildflowers",
+     -0.112
+    ],
+    [
+     "the area is renowned for its wild flowers",
+     -0.112
+    ],
+    [
+     "the area is renowned for it is wild flowers",
+     -0.4
+    ],
+    [
+     "the area is renown for its wild flowers",
+     -0.482
+    ],
+    [
+     "the area is renowned for its wild flours",
+     -0.651
+    ]
+   ],
+   "llm1": "the area is renowned for its wildflowers",
+   "llm5": "the area is renowned for its wild flowers",
+   "adaptive": "the area is renowned for its wild flowers",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.286
+  },
+  {
+   "id": "common_voice_en_28894329",
+   "ref": "it is only one of the nepalese scripts that can be written in monogram",
+   "n": 3,
+   "nbest": [
+    [
+     "it is only one of the nepalese scripts that can be written in monogram",
+     -0.197
+    ],
+    [
+     "it is only one of the nepali scripts that can be written in monogram",
+     -0.291
+    ],
+    [
+     "is only one of the nepalese scripts that can be written in monogram",
+     -0.315
+    ],
+    [
+     "it is only one of the net police scripts that can be written in monogram",
+     -0.323
+    ],
+    [
+     "there is only one of the nepalese scripts that can be written in monogram",
+     -0.371
+    ]
+   ],
+   "llm1": "it is only one of the nepalese scripts that can be written in monogram",
+   "llm5": "it is only one of the nepali scripts that can be written in monogram",
+   "adaptive": "it is only one of the nepali scripts that can be written in monogram",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.071
+  },
+  {
+   "id": "common_voice_en_23834702",
+   "ref": "redland is served by bus services operated by onest west of england",
+   "n": 2,
+   "nbest": [
+    [
+     "redland is served by bus services operated by onest west of england",
+     -0.18
+    ],
+    [
+     "redland is served by bus services operated by firstwest of england",
+     -0.314
+    ],
+    [
+     "redland is served by bus services operated by onest western england",
+     -0.338
+    ],
+    [
+     "redland is served by bus services operated by onest wester england",
+     -0.382
+    ],
+    [
+     "redland is served by both services operated by onest west of england",
+     -0.47
+    ]
+   ],
+   "llm1": "redland is served by bus services operated by onest west of england",
+   "llm5": "redland is served by bus services operated by first west of england",
+   "adaptive": "redland is served by bus services operated by first west of england",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.083
+  },
+  {
+   "id": "common_voice_en_158466",
+   "ref": "she went over to mister jared is house",
+   "n": 2,
+   "nbest": [
+    [
+     "she went over to mister jared is house",
+     -0.147
+    ],
+    [
+     "she went over to mister jarrett is house",
+     -0.192
+    ],
+    [
+     "she went over to mister jarrod is house",
+     -0.252
+    ],
+    [
+     "she went over to mister gerrit is house",
+     -0.358
+    ],
+    [
+     "she went over to mister jarret is house",
+     -0.436
+    ]
+   ],
+   "llm1": "she went over to mister jared is house",
+   "llm5": "she went over to mister jarrett is house",
+   "adaptive": "she went over to mister jarrett is house",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.125
+  },
+  {
+   "id": "common_voice_en_20189984",
+   "ref": "during the battle reprisal suffered two officers seriously wounded and one man killed",
+   "n": 3,
+   "nbest": [
+    [
+     "during the battle reprisal suffered two officers seriously wounded and one man killed",
+     -0.178
+    ],
+    [
+     "during the battle reprizel suffered two officers seriously wounded and one man killed",
+     -0.24
+    ],
+    [
+     "during the battle repraisal suffered two officers seriously wounded and one man killed",
+     -0.31
+    ],
+    [
+     "during the battle represil suffered two officers seriously wounded and one man killed",
+     -0.312
+    ],
+    [
+     "during the battle represol suffered two officers seriously wounded and one man killed",
+     -0.32
+    ]
+   ],
+   "llm1": "during the battle reprisal suffered two officers seriously wounded and one man killed",
+   "llm5": "during the battle reprisal suffered two officers seriously wounded and one man killed",
+   "adaptive": "during the battle repriseal suffered two officers seriously wounded and one man killed",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.077
+  },
+  {
+   "id": "common_voice_en_21162457",
+   "ref": "it can be pushed and tugged while molten to create certain effects",
+   "n": 4,
+   "nbest": [
+    [
+     "it can be pushed and tugged while molten to create certain effects",
+     -0.235
+    ],
+    [
+     "it can be pushed and tugged while molten to create sydney fix",
+     -0.329
+    ],
+    [
+     "it can be pushed and tugged while molten to create satin effects",
+     -0.331
+    ],
+    [
+     "it can be pushed and tugged while molten to create sitin effects",
+     -0.388
+    ],
+    [
+     "it can be pushed and tugged while molten to create a certain effect",
+     -0.392
+    ]
+   ],
+   "llm1": "it can be pushed and tugged while molten to create certain effects",
+   "llm5": "it can be pushed and tugged while molten to create satin effects",
+   "adaptive": "it can be pushed and tugged while molten to create satin effects",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.083
+  },
+  {
+   "id": "common_voice_en_96316",
+   "ref": "book a table at georgetown cupcake in georgia for two people",
+   "n": 1,
+   "nbest": [
+    [
+     "book a table at georgetown cupcake in georgia for two people",
+     -0.058
+    ],
+    [
+     "book a table at georgetown cup cake in georgia for two people",
+     -0.36
+    ],
+    [
+     "book a table at georgetown cupcake and georgia for two people",
+     -0.389
+    ],
+    [
+     "book a table of georgetown cupcake in georgia for two people",
+     -0.428
+    ],
+    [
+     "book a table at georgetown cupcakes in georgia for two people",
+     -0.477
+    ]
+   ],
+   "llm1": "book a table at georgetown cupcake in georgetown for two people",
+   "llm5": "book a table at georgetown cupcake in georgetown for two people",
+   "adaptive": "book a table at georgetown cupcake in georgetown for two people",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_49268",
+   "ref": "i can not think of any reason why she was killed",
+   "n": 4,
+   "nbest": [
+    [
+     "i can not think of any reason why she was killed",
+     -0.362
+    ],
+    [
+     "i can not think of any reason why he was killed",
+     -0.435
+    ],
+    [
+     "i can not think of any reason why she was told",
+     -0.58
+    ],
+    [
+     "i can not think of any reason why she was cold",
+     -0.606
+    ],
+    [
+     "i can not think of any reason why she was caught",
+     -0.61
+    ]
+   ],
+   "llm1": "i can not think of any reason why she was killed",
+   "llm5": "i can not think of any reason why she was killed",
+   "adaptive": "i can not think of any reason why he was killed",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_18287172",
+   "ref": "parcels arrive just in time",
+   "n": 4,
+   "nbest": [
+    [
+     "parcels arrive just in time",
+     -0.388
+    ],
+    [
+     "parsle arrived just in time",
+     -0.55
+    ],
+    [
+     "parcel arrived just in time",
+     -0.583
+    ],
+    [
+     "parcels arrived just in time",
+     -0.587
+    ],
+    [
+     "parsle arrive just in time",
+     -0.601
+    ]
+   ],
+   "llm1": "parcels arrive just in time",
+   "llm5": "parcels arrived just in time",
+   "adaptive": "parcels arrived just in time",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.2
+  }
+ ],
+ "extra hypotheses redundant (no gain)": [
+  {
+   "id": "common_voice_en_33001735",
+   "ref": "nissen",
+   "n": 5,
+   "nbest": [
+    [
+     "nesson",
+     -1.012
+    ],
+    [
+     "listen",
+     -1.258
+    ],
+    [
+     "nissen",
+     -1.316
+    ],
+    [
+     "nessun",
+     -1.604
+    ],
+    [
+     "nisten",
+     -1.85
+    ]
+   ],
+   "llm1": "nesson",
+   "llm5": "nesson",
+   "adaptive": "nesson",
+   "wer_top1": 1.0,
+   "wer_adapt": 1.0
+  },
+  {
+   "id": "common_voice_en_18758032",
+   "ref": "as a consequence the hajj has become increasingly crowded",
+   "n": 4,
+   "nbest": [
+    [
+     "as a consequence the hodge has become increasingly crowded",
+     -0.285
+    ],
+    [
+     "as a consequence the harsh has become increasingly crowded",
+     -0.345
+    ],
+    [
+     "as a consequence the hinge has become increasingly crowded",
+     -0.406
+    ],
+    [
+     "as a consequence the hash has become increasingly crowded",
+     -0.408
+    ],
+    [
+     "as a consequence the hog has become increasingly crowded",
+     -0.425
+    ]
+   ],
+   "llm1": "as a consequence the hague has become increasingly crowded",
+   "llm5": "as a consequence the hague has become increasingly crowded",
+   "adaptive": "as a consequence the hague has become increasingly crowded",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_556916",
+   "ref": "who is this gal she is going to marry",
+   "n": 4,
+   "nbest": [
+    [
+     "who is this guy she is going to marry",
+     -0.417
+    ],
+    [
+     "who is the skull she is going to marry",
+     -0.49
+    ],
+    [
+     "whose the sky is she is going to marry",
+     -0.598
+    ],
+    [
+     "who is the sky she is going to marry",
+     -0.604
+    ],
+    [
+     "who is the scars she is going to marry",
+     -0.622
+    ]
+   ],
+   "llm1": "who is this guy she is going to marry",
+   "llm5": "who is this guy she is going to marry",
+   "adaptive": "who is this guy she is going to marry",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_23716273",
+   "ref": "it was the same persecutor that had followed him before",
+   "n": 4,
+   "nbest": [
+    [
+     "it was the same prosecutor that had followed him before",
+     -0.269
+    ],
+    [
+     "it was the same persecutor that had followed him before",
+     -0.327
+    ],
+    [
+     "it was the same persecutor that had fallen before",
+     -0.431
+    ],
+    [
+     "it was the same prosecutor i had followed him before",
+     -0.452
+    ],
+    [
+     "it was the same persecutor i had followed him before",
+     -0.461
+    ]
+   ],
+   "llm1": "it was the same prosecutor that had followed him before",
+   "llm5": "it was the same prosecutor that had followed him before",
+   "adaptive": "it was the same prosecutor that had followed him before",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.1
+  },
+  {
+   "id": "common_voice_en_32332",
+   "ref": "missus sarah does not either",
+   "n": 5,
+   "nbest": [
+    [
+     "missus sermard does not eat",
+     -0.726
+    ],
+    [
+     "missus stewart does not eat it",
+     -0.804
+    ],
+    [
+     "missus schimmer does not eat it",
+     -0.829
+    ],
+    [
+     "missus schema does not eat it",
+     -0.831
+    ],
+    [
+     "missus chairman it does not eat",
+     -0.832
+    ]
+   ],
+   "llm1": "missus sermard does not eat",
+   "llm5": "missus schimmer does not eat it",
+   "adaptive": "missus schimmer does not eat it",
+   "wer_top1": 0.4,
+   "wer_adapt": 0.6
+  },
+  {
+   "id": "common_voice_en_20578583",
+   "ref": "yossarian is doc daneeka is only friend on the base",
+   "n": 5,
+   "nbest": [
+    [
+     "if sarian is dark then he can only friend on the base",
+     -0.562
+    ],
+    [
+     "if syrian is dark then he can only friend on the base",
+     -0.604
+    ],
+    [
+     "if sarian is dark then he gets only friend on the base",
+     -0.604
+    ],
+    [
+     "if sarian is dark then he gets only friends on the base",
+     -0.609
+    ],
+    [
+     "if sarian is dark then he is only friend on the base",
+     -0.618
+    ]
+   ],
+   "llm1": "if sariyan is dark then he can only friend on the base",
+   "llm5": "if syrian is dark then he gets only friend on the base",
+   "adaptive": "if syrian is dark then he gets only friend on the base",
+   "wer_top1": 0.6,
+   "wer_adapt": 0.6
+  },
+  {
+   "id": "common_voice_en_23452497",
+   "ref": "indeed the cade rebellion in general was modeled on the national front",
+   "n": 5,
+   "nbest": [
+    [
+     "indeed the catering one billion in the general was modeled on the national front",
+     -0.336
+    ],
+    [
+     "indeed the catered one billion in the general was modeled on the national front",
+     -0.387
+    ],
+    [
+     "indeed the catering one billion in the general was modeled on international fraud",
+     -0.424
+    ],
+    [
+     "indeed the catering one billion in the general was modeled on the national fraud",
+     -0.433
+    ],
+    [
+     "indeed the caterer one billion in the general was modeled on the national front",
+     -0.438
+    ]
+   ],
+   "llm1": "indeed the catering one billion in the general was modeled on the national front",
+   "llm5": "indeed the catering one billion in the general was modeled on the national front",
+   "adaptive": "indeed the catering one billion in the general was modeled on the national front",
+   "wer_top1": 0.333,
+   "wer_adapt": 0.333
+  },
+  {
+   "id": "common_voice_en_30349823",
+   "ref": "the village is populated by turks",
+   "n": 5,
+   "nbest": [
+    [
+     "i will leave these popular divide tools",
+     -0.96
+    ],
+    [
+     "i will leave these popular divided tools",
+     -0.969
+    ],
+    [
+     "i will leave these popular delbye tools",
+     -1.0
+    ],
+    [
+     "i will leave these populated by tools",
+     -1.024
+    ],
+    [
+     "i will leave these popular little white tools",
+     -1.037
+    ]
+   ],
+   "llm1": "i will leave these popular diet pills",
+   "llm5": "i will leave these popular diebold tools",
+   "adaptive": "i will leave these popular diebold tools",
+   "wer_top1": 1.167,
+   "wer_adapt": 1.167
+  },
+  {
+   "id": "common_voice_en_27308157",
+   "ref": "dickeyville was not formally platted",
+   "n": 5,
+   "nbest": [
+    [
+     "dq really was not formally plotted",
+     -0.626
+    ],
+    [
+     "dq really was not formally plated",
+     -0.679
+    ],
+    [
+     "dq really was not formally planted",
+     -0.694
+    ],
+    [
+     "dq really was not formally plattered",
+     -0.813
+    ],
+    [
+     "dq will leave us not formally plotted",
+     -0.821
+    ]
+   ],
+   "llm1": "dq really was not formally plotted",
+   "llm5": "dq really was not formally plotted",
+   "adaptive": "dq really was not formally plotted",
+   "wer_top1": 0.6,
+   "wer_adapt": 0.6
+  },
+  {
+   "id": "common_voice_en_99594",
+   "ref": "and the murmur lasted longer than a simple vow would have",
+   "n": 4,
+   "nbest": [
+    [
+     "and the murderer lasted longer than the simple foul would have",
+     -0.368
+    ],
+    [
+     "and the murmur lasts longer than the simple foul will have",
+     -0.411
+    ],
+    [
+     "and the murmur lasted longer than the simple foul would have",
+     -0.434
+    ],
+    [
+     "and the murderer lasted longer than the simple foul will have",
+     -0.451
+    ],
+    [
+     "and the murderer lasts longer than the simple foul will have",
+     -0.509
+    ]
+   ],
+   "llm1": "and the murderer lasted longer than the simple fool would have",
+   "llm5": "and the murderer lasted longer than the simple foul would have",
+   "adaptive": "and the murderer lasted longer than the simple foul would have",
+   "wer_top1": 0.273,
+   "wer_adapt": 0.273
+  },
+  {
+   "id": "common_voice_en_555684",
+   "ref": "but there they saw a crystal shop that offered refreshing mint tea",
+   "n": 5,
+   "nbest": [
+    [
+     "further they saw a christian shop that offered refreshing mint tea",
+     -0.565
+    ],
+    [
+     "further they saw a christianshop that offered refreshing mint tea",
+     -0.576
+    ],
+    [
+     "further they show a christian shop that offer refreshing mint tea",
+     -0.585
+    ],
+    [
+     "further they show a christianshop that offer refreshing mint tea",
+     -0.598
+    ],
+    [
+     "further they show a christian shop that offered refreshing mint tea",
+     -0.605
+    ]
+   ],
+   "llm1": "further they saw a christian shop that offered refreshing mint tea",
+   "llm5": "further they saw a christian shop that offered refreshing mint tea",
+   "adaptive": "further they saw a christian shop that offered refreshing mint tea",
+   "wer_top1": 0.25,
+   "wer_adapt": 0.25
+  },
+  {
+   "id": "common_voice_en_160166",
+   "ref": "please bring mama back",
+   "n": 5,
+   "nbest": [
+    [
+     "please bring them back",
+     -0.818
+    ],
+    [
+     "please bring it back",
+     -0.868
+    ],
+    [
+     "please bring that back",
+     -0.941
+    ],
+    [
+     "please bring me back",
+     -0.95
+    ],
+    [
+     "please bring now back",
+     -1.083
+    ]
+   ],
+   "llm1": "please bring them back",
+   "llm5": "please bring them back",
+   "adaptive": "please bring them back",
+   "wer_top1": 0.25,
+   "wer_adapt": 0.25
+  },
+  {
+   "id": "common_voice_en_35661689",
+   "ref": "patti stood to be governor of the province",
+   "n": 4,
+   "nbest": [
+    [
+     "that is due to the governor of the province",
+     -0.301
+    ],
+    [
+     "that is to be governor of the province",
+     -0.399
+    ],
+    [
+     "that is true to the governor of the province",
+     -0.402
+    ],
+    [
+     "it is due to the governor of the province",
+     -0.425
+    ],
+    [
+     "that is too to be governor of the province",
+     -0.485
+    ]
+   ],
+   "llm1": "that is due to the governor of the province",
+   "llm5": "that is due to the governor of the province",
+   "adaptive": "that is due to the governor of the province",
+   "wer_top1": 0.5,
+   "wer_adapt": 0.5
+  },
+  {
+   "id": "common_voice_en_479847",
+   "ref": "about eleven i walked back to my home in maybury because nothing seemed to be happening",
+   "n": 4,
+   "nbest": [
+    [
+     "about eleven i walked back to my home in mayberry because nothing seemed to be happening",
+     -0.191
+    ],
+    [
+     "about eleven i walked back to my home in maybury because nothing seemed to be happening",
+     -0.204
+    ],
+    [
+     "about eleven i walk back to my home in mayberry because nothing seemed to be happening",
+     -0.243
+    ],
+    [
+     "about eleven i walked back to my home in maybery because nothing seemed to be happening",
+     -0.263
+    ],
+    [
+     "about eleven i walk back to my home in maybury because nothing seemed to be happening",
+     -0.266
+    ]
+   ],
+   "llm1": "about eleven i walked back to my home in mayberry because nothing seemed to be happening",
+   "llm5": "about eleven i walked back to my home in mayberry because nothing seemed to be happening",
+   "adaptive": "about eleven i walked back to my home in mayberry because nothing seemed to be happening",
+   "wer_top1": 0.062,
+   "wer_adapt": 0.062
+  },
+  {
+   "id": "common_voice_en_22039489",
+   "ref": "two militiamen joseph miller and abram benton moses were killed",
+   "n": 4,
+   "nbest": [
+    [
+     "two militiamen joseph miller and abraham benton moses were killed",
+     -0.233
+    ],
+    [
+     "two militia men joseph miller and abraham benton moses were killed",
+     -0.361
+    ],
+    [
+     "two militiamen joseph miller and abraham benson moses were killed",
+     -0.362
+    ],
+    [
+     "two militiamen joseph miller and apron benton moses were killed",
+     -0.374
+    ],
+    [
+     "two militiamen joseph miller and april benton moses were killed",
+     -0.466
+    ]
+   ],
+   "llm1": "two militiamen joseph miller and abraham benton moses were killed",
+   "llm5": "two militiamen joseph miller and abraham benton moses were killed",
+   "adaptive": "two militiamen joseph miller and abraham benton moses were killed",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.1
+  },
+  {
+   "id": "common_voice_en_26333888",
+   "ref": "all repdigits are palindromic numbers and are multiples of repunits",
+   "n": 4,
+   "nbest": [
+    [
+     "all representative digits are palindromic numbers and are multiples of representative units",
+     -0.27
+    ],
+    [
+     "old representative digits are palindromic numbers and are multiples of representative units",
+     -0.292
+    ],
+    [
+     "all representative digits are palindrome numbers and are multiples of representative units",
+     -0.377
+    ],
+    [
+     "old representative digits are palindrome numbers and are multiples of representative units",
+     -0.392
+    ],
+    [
+     "all representative digits are palantromic numbers and are multiples of representative units",
+     -0.405
+    ]
+   ],
+   "llm1": "all representative digits are palindromic numbers and are multiples of representative units",
+   "llm5": "all representative digits are palindromic numbers and are multiples of representative units",
+   "adaptive": "all representative digits are palindromic numbers and are multiples of representative units",
+   "wer_top1": 0.4,
+   "wer_adapt": 0.4
+  },
+  {
+   "id": "common_voice_en_29224",
+   "ref": "on his hands and knees",
+   "n": 5,
+   "nbest": [
+    [
+     "on his hands and feet",
+     -1.221
+    ],
+    [
+     "zero what is that",
+     -1.227
+    ],
+    [
+     "hold his hands and feet",
+     -1.292
+    ],
+    [
+     "what is that that means",
+     -1.306
+    ],
+    [
+     "i want his hat to be",
+     -1.349
+    ]
+   ],
+   "llm1": "on his hands and feet",
+   "llm5": "zero what is that",
+   "adaptive": "zero what is that",
+   "wer_top1": 0.2,
+   "wer_adapt": 1.0
+  },
+  {
+   "id": "common_voice_en_18335306",
+   "ref": "my endeavors were unsuccessful",
+   "n": 4,
+   "nbest": [
+    [
+     "mine devers were unsuccessful",
+     -0.468
+    ],
+    [
+     "mine devours were unsuccessful",
+     -0.559
+    ],
+    [
+     "mindeaders were unsuccessful",
+     -0.568
+    ],
+    [
+     "mindevers were unsuccessful",
+     -0.683
+    ],
+    [
+     "mind devers were unsuccessful",
+     -0.701
+    ]
+   ],
+   "llm1": "mine devers were unsuccessful",
+   "llm5": "mine deflators were unsuccessful",
+   "adaptive": "mine deflators were unsuccessful",
+   "wer_top1": 0.5,
+   "wer_adapt": 0.5
+  },
+  {
+   "id": "common_voice_en_19739890",
+   "ref": "this included the rochester railway bridge designed by joseph cubitt",
+   "n": 5,
+   "nbest": [
+    [
+     "this included the rochester railway bridge designed by joseph kivet",
+     -0.529
+    ],
+    [
+     "this included the rochester railway bridge designed by joseph kiewicz",
+     -0.535
+    ],
+    [
+     "this included the rochester railway bridge designed by joseph kibbett",
+     -0.555
+    ],
+    [
+     "this included the rochester railway bridge designed by joseph kibet",
+     -0.556
+    ],
+    [
+     "this included the rochester railway bridge designed by joseph kibbet",
+     -0.56
+    ]
+   ],
+   "llm1": "this included the rochester railway bridge designed by joseph kivett",
+   "llm5": "this included the rochester railway bridge designed by joseph kibble",
+   "adaptive": "this included the rochester railway bridge designed by joseph kibble",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.1
+  },
+  {
+   "id": "common_voice_en_191554",
+   "ref": "out of the frying pan into the fire",
+   "n": 5,
+   "nbest": [
+    [
+     "out of the frying pan and into the fire",
+     -0.402
+    ],
+    [
+     "out at the frying pan and into the fire",
+     -0.406
+    ],
+    [
+     "out at the front pin and into the fire",
+     -0.411
+    ],
+    [
+     "out at the front pin and into the far",
+     -0.474
+    ],
+    [
+     "out at the front pin and enter the fire",
+     -0.48
+    ]
+   ],
+   "llm1": "out of the frying pan and into the fire",
+   "llm5": "out of the frying pan and into the fire",
+   "adaptive": "out of the frying pan and into the fire",
+   "wer_top1": 0.125,
+   "wer_adapt": 0.125
+  },
+  {
+   "id": "common_voice_en_28215079",
+   "ref": "the administrative resource is only one part that determines the election outcome",
+   "n": 5,
+   "nbest": [
+    [
+     "that mystery episode is only one part that it means the election outcome",
+     -0.467
+    ],
+    [
+     "that mystery episode is only one pack that it means the election outcome",
+     -0.481
+    ],
+    [
+     "that misery episode is only one pack that it means the election outcome",
+     -0.484
+    ],
+    [
+     "that necessary episode is only one part that it means the election outcome",
+     -0.485
+    ],
+    [
+     "that misery episode is only one part that it means the election outcome",
+     -0.485
+    ]
+   ],
+   "llm1": "that mystery episode is only one part that it means the election outcome",
+   "llm5": "that mystery episode is only one part that it means the election outcome",
+   "adaptive": "that mystery episode is only one part that it means the election outcome",
+   "wer_top1": 0.417,
+   "wer_adapt": 0.417
+  },
+  {
+   "id": "common_voice_en_20828020",
+   "ref": "the pytchley hotel is named after the local pytchley hunt",
+   "n": 4,
+   "nbest": [
+    [
+     "the pickedly hotel is named after the local pickedly hunt",
+     -0.276
+    ],
+    [
+     "the pictley hotel is named after the local pictley hunt",
+     -0.359
+    ],
+    [
+     "the pictly hotel is named after the local pictly hunt",
+     -0.383
+    ],
+    [
+     "the pixly hotel is named after the local pixly hunt",
+     -0.439
+    ],
+    [
+     "the pictally hotel is named after the local pictally hunt",
+     -0.457
+    ]
+   ],
+   "llm1": "the pickleigh hotel is named after the local pickleigh hunt",
+   "llm5": "the pewley hotel is named after the local pewley hunt",
+   "adaptive": "the pewley hotel is named after the local pewley hunt",
+   "wer_top1": 0.2,
+   "wer_adapt": 0.2
+  },
+  {
+   "id": "common_voice_en_19614486",
+   "ref": "a user is invited to rate a moderator is decision",
+   "n": 5,
+   "nbest": [
+    [
+     "a user is invited to rate a moderate resolution",
+     -0.55
+    ],
+    [
+     "i use this invited to rate a moderate resolution",
+     -0.588
+    ],
+    [
+     "a user is invited to create a moderate resolution",
+     -0.622
+    ],
+    [
+     "i use this invited to create a moderate resolution",
+     -0.652
+    ],
+    [
+     "a user is invited to read the moderate resolution",
+     -0.694
+    ]
+   ],
+   "llm1": "a user is invited to rate a moderate resolution",
+   "llm5": "a user is invited to rate a moderate resolution",
+   "adaptive": "a user is invited to rate a moderate resolution",
+   "wer_top1": 0.3,
+   "wer_adapt": 0.3
+  },
+  {
+   "id": "common_voice_en_22065838",
+   "ref": "joseph bancroft reade as vicar",
+   "n": 5,
+   "nbest": [
+    [
+     "joseph bancroft reed is vicar",
+     -0.514
+    ],
+    [
+     "joseph bancroft reid is vicar",
+     -0.545
+    ],
+    [
+     "joseph bancroft read is vicar",
+     -0.561
+    ],
+    [
+     "joseph bencroft reed is vicar",
+     -0.593
+    ],
+    [
+     "joseph bencroft reid is vicar",
+     -0.631
+    ]
+   ],
+   "llm1": "joseph bancroft reed is vicar",
+   "llm5": "joseph bancroft reed is vicar",
+   "adaptive": "joseph bancroft reed is vicar",
+   "wer_top1": 0.4,
+   "wer_adapt": 0.4
+  },
+  {
+   "id": "common_voice_en_19348921",
+   "ref": "usbek for his part is troubled by religious contrasts",
+   "n": 4,
+   "nbest": [
+    [
+     "respect for his part is troubled by religious contrasts",
+     -0.297
+    ],
+    [
+     "respect for a spot is troubled by religious contrasts",
+     -0.338
+    ],
+    [
+     "respect for its part is troubled by religious contrasts",
+     -0.358
+    ],
+    [
+     "respect for as part is troubled by religious contrasts",
+     -0.415
+    ],
+    [
+     "respect for this part is troubled by religious contrasts",
+     -0.43
+    ]
+   ],
+   "llm1": "respect for his part is troubled by religious contrasts",
+   "llm5": "respect for his part is troubled by religious contrasts",
+   "adaptive": "respect for his part is troubled by religious contrasts",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.111
+  }
+ ],
+ "missed: n=1 but oracle better": [
+  {
+   "id": "common_voice_en_22782368",
+   "ref": "the term feminism was created like a political illustrated ideology at that period",
+   "n": 1,
+   "nbest": [
+    [
+     "the term feminism was created like a political illustrated ideology at that period",
+     -0.04
+    ],
+    [
+     "the term feminist was created like a political illustrated ideology at that period",
+     -0.386
+    ],
+    [
+     "the term feminism was created like a political illustrated ideology in that period",
+     -0.438
+    ],
+    [
+     "the term feminism was created like a political illustrated ideology at that time period",
+     -0.464
+    ],
+    [
+     "the term feminism was created like a political illustrated ideology at that period .",
+     -0.471
+    ]
+   ],
+   "llm1": "the term feminism was created like a political ideology at that period",
+   "llm5": "the term feminism was created like a political illustrated ideology at that period",
+   "adaptive": "the term feminism was created like a political ideology at that period",
+   "wer_top1": 0.0,
+   "wer_adapt": 0.077
+  },
+  {
+   "id": "common_voice_en_36696083",
+   "ref": "the port of buenos aires had that exclusive right",
+   "n": 1,
+   "nbest": [
+    [
+     "the poor of one of iris had that exclusive right",
+     -0.119
+    ],
+    [
+     "the port of buenos aires had that exclusive right",
+     -0.401
+    ],
+    [
+     "the poor of buenos aires had that exclusive right",
+     -0.409
+    ],
+    [
+     "the poor of one of irish had that exclusive right",
+     -0.418
+    ],
+    [
+     "the port of one of iris had that exclusive right",
+     -0.454
+    ]
+   ],
+   "llm1": "the poor of one of iris had that exclusive right",
+   "llm5": "the port of buenos aires had that exclusive right",
+   "adaptive": "the poor of one of iris had that exclusive right",
+   "wer_top1": 0.444,
+   "wer_adapt": 0.444
+  },
+  {
+   "id": "common_voice_en_22981587",
+   "ref": "the threerd councilor was sacked due to an incident",
+   "n": 1,
+   "nbest": [
+    [
+     "the threerd counselor was sacked due to an incident",
+     -0.11
+    ],
+    [
+     "the threerd councilor was sacked due to an incident",
+     -0.252
+    ],
+    [
+     "the threerd consular was sacked due to an incident",
+     -0.448
+    ],
+    [
+     "the threerd counselor was sacred due to an incident",
+     -0.513
+    ],
+    [
+     "the threerd counselor was sucked due to an incident",
+     -0.585
+    ]
+   ],
+   "llm1": "the threerd counselor was sacked due to an incident",
+   "llm5": "the threerd councillor was sacked due to an incident",
+   "adaptive": "the threerd counselor was sacked due to an incident",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_18618791",
+   "ref": "women do not like slobs",
+   "n": 1,
+   "nbest": [
+    [
+     "women do not like slabs",
+     -0.169
+    ],
+    [
+     "women do not like slums",
+     -0.41
+    ],
+    [
+     "women do not like sloths",
+     -0.506
+    ],
+    [
+     "women do not like slobs",
+     -0.564
+    ],
+    [
+     "women do not like slops",
+     -0.567
+    ]
+   ],
+   "llm1": "women do not like slabs",
+   "llm5": "women do not like slobs",
+   "adaptive": "women do not like slabs",
+   "wer_top1": 0.2,
+   "wer_adapt": 0.2
+  },
+  {
+   "id": "common_voice_en_19724450",
+   "ref": "softmodems are sometimes used as an example of a hard real time system",
+   "n": 1,
+   "nbest": [
+    [
+     "soft modems are sometimes used as an example of a hard real time system",
+     -0.048
+    ],
+    [
+     "soft modems are sometimes used as an example of a hard realtime system",
+     -0.219
+    ],
+    [
+     "soft motums are sometimes used as an example of a hard real time system",
+     -0.273
+    ],
+    [
+     "soft motives are sometimes used as an example of a hard real time system",
+     -0.276
+    ],
+    [
+     "soft motems are sometimes used as an example of a hard real time system",
+     -0.279
+    ]
+   ],
+   "llm1": "soft modems are sometimes used as an example of a hard real time system",
+   "llm5": "softmodems are sometimes used as an example of a hard real time system",
+   "adaptive": "soft modems are sometimes used as an example of a hard real time system",
+   "wer_top1": 0.154,
+   "wer_adapt": 0.154
+  },
+  {
+   "id": "common_voice_en_17932254",
+   "ref": "the fruit peel was cut in thick slices",
+   "n": 1,
+   "nbest": [
+    [
+     "the fruit pill was cut in thick slices",
+     -0.119
+    ],
+    [
+     "the fruit peel was cut in thick slices",
+     -0.297
+    ],
+    [
+     "the fruit pillow was cut in thick slices",
+     -0.508
+    ],
+    [
+     "the fruit pill was cut into thick slices",
+     -0.544
+    ],
+    [
+     "the fruit pile was cut in thick slices",
+     -0.554
+    ]
+   ],
+   "llm1": "the fruit pudding was cut in thick slices",
+   "llm5": "the fruit peel was cut in thick slices",
+   "adaptive": "the fruit pudding was cut in thick slices",
+   "wer_top1": 0.125,
+   "wer_adapt": 0.125
+  },
+  {
+   "id": "common_voice_en_578103",
+   "ref": "among these people were a couple of cyclists a gardener i employed sometimes and a girl carrying a baby",
+   "n": 1,
+   "nbest": [
+    [
+     "among these people were a couple of cyclists a gardener i employed sometimes in a girl carrying a baby",
+     -0.082
+    ],
+    [
+     "among these people were a couple of cyclists a gardener i employed sometimes and a girl carrying a baby",
+     -0.109
+    ],
+    [
+     "among these people were a couple of cyclist a gardener i employed sometimes in a girl carrying a baby",
+     -0.199
+    ],
+    [
+     "among these people were a couple of cyclists a gardner i employed sometimes in a girl carrying a baby",
+     -0.216
+    ],
+    [
+     "among these people were a couple of cyclists a gardener i employed in a girl carrying a baby",
+     -0.219
+    ]
+   ],
+   "llm1": "among these people were a couple of cyclists a gardener i employed sometimes in a girl carrying a baby",
+   "llm5": "among these people were a couple of cyclists a gardener i employed sometimes and a girl carrying a baby",
+   "adaptive": "among these people were a couple of cyclists a gardener i employed sometimes in a girl carrying a baby",
+   "wer_top1": 0.053,
+   "wer_adapt": 0.053
+  },
+  {
+   "id": "common_voice_en_34926227",
+   "ref": "rhodes has helped found many organizations and sits upon several board of directors",
+   "n": 1,
+   "nbest": [
+    [
+     "roads has helped found many organizations and sits upon several board of directors",
+     -0.1
+    ],
+    [
+     "rhodes has helped found many organizations and sits upon several board of directors",
+     -0.161
+    ],
+    [
+     "rodes has helped found many organizations and sits upon several board of directors",
+     -0.252
+    ],
+    [
+     "roads has helped find many organizations and sits upon several board of directors",
+     -0.272
+    ],
+    [
+     "road is has helped found many organizations and sits upon several board of directors",
+     -0.317
+    ]
+   ],
+   "llm1": "roads has helped found many organizations and sits upon several boards of directors",
+   "llm5": "rhodes has helped found many organizations and sits upon several board of directors",
+   "adaptive": "roads has helped found many organizations and sits upon several boards of directors",
+   "wer_top1": 0.077,
+   "wer_adapt": 0.154
+  },
+  {
+   "id": "common_voice_en_36363308",
+   "ref": "it may be based on a model or algorithm",
+   "n": 1,
+   "nbest": [
+    [
+     "it may be based on the model or algorithm",
+     -0.094
+    ],
+    [
+     "it may be based on the model or awkward rhythm",
+     -0.436
+    ],
+    [
+     "it may be based on a model or algorithm",
+     -0.452
+    ],
+    [
+     "it may be based on model or algorithm",
+     -0.463
+    ],
+    [
+     "it may be based on the motto or algorithm",
+     -0.528
+    ]
+   ],
+   "llm1": "it may be based on the model or algorithm",
+   "llm5": "it may be based on a model or algorithm",
+   "adaptive": "it may be based on the model or algorithm",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_28735950",
+   "ref": "it can come as a suppository or as a medicated wipe",
+   "n": 1,
+   "nbest": [
+    [
+     "it can come as a suppository or as a medicated white",
+     -0.081
+    ],
+    [
+     "it can come as a suppository or as a medicated wife",
+     -0.209
+    ],
+    [
+     "it can come as a suppository or as a medicated wipe",
+     -0.213
+    ],
+    [
+     "it can come as a supository or as a medicated white",
+     -0.254
+    ],
+    [
+     "it can come as the suppository or as a medicated white",
+     -0.368
+    ]
+   ],
+   "llm1": "it can come as a suppository or as a medicated vaginal cream",
+   "llm5": "it can come as a suppository or as a medicated wipe",
+   "adaptive": "it can come as a suppository or as a medicated vaginal cream",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.182
+  },
+  {
+   "id": "common_voice_en_610563",
+   "ref": "divers found a dead person in the lake",
+   "n": 1,
+   "nbest": [
+    [
+     "diverse found a dead person in the lake",
+     -0.077
+    ],
+    [
+     "divers found a dead person in the lake",
+     -0.219
+    ],
+    [
+     "diverse found a dead person in the lake .",
+     -0.506
+    ],
+    [
+     "diverse felt a dead person in the lake",
+     -0.533
+    ],
+    [
+     "diiverse found a dead person in the lake",
+     -0.54
+    ]
+   ],
+   "llm1": "diverse found a dead person in the lake",
+   "llm5": "divers found a dead person in the lake",
+   "adaptive": "diverse found a dead person in the lake",
+   "wer_top1": 0.125,
+   "wer_adapt": 0.125
+  },
+  {
+   "id": "common_voice_en_22172935",
+   "ref": "after world war two it was used to house displaced poles",
+   "n": 1,
+   "nbest": [
+    [
+     "after world war ii it was used to house displaced poles",
+     -0.112
+    ],
+    [
+     "after world war ii it was used to house displaced polls",
+     -0.232
+    ],
+    [
+     "after world war two it was used to house displaced poles",
+     -0.27
+    ],
+    [
+     "after wwii it was used to house displaced poles",
+     -0.338
+    ],
+    [
+     "after world war two it was used to house displaced polls",
+     -0.394
+    ]
+   ],
+   "llm1": "after world war ii it was used to house displaced poles",
+   "llm5": "after world war two it was used to house displaced poles",
+   "adaptive": "after world war ii it was used to house displaced poles",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.091
+  },
+  {
+   "id": "common_voice_en_687890",
+   "ref": "then he turned to the boy",
+   "n": 1,
+   "nbest": [
+    [
+     "then you turn to the boy",
+     -0.145
+    ],
+    [
+     "then he turned to the boy",
+     -0.699
+    ],
+    [
+     "then you turn to the boi",
+     -0.75
+    ],
+    [
+     "then you turn to the bow",
+     -0.754
+    ],
+    [
+     "then you turn to the boy .",
+     -0.762
+    ]
+   ],
+   "llm1": "then you turn to the boy",
+   "llm5": "then he turned to the boy",
+   "adaptive": "then you turn to the boy",
+   "wer_top1": 0.333,
+   "wer_adapt": 0.333
+  },
+  {
+   "id": "common_voice_en_18608539",
+   "ref": "i graduated with a bachelors of science degree",
+   "n": 1,
+   "nbest": [
+    [
+     "i graduated with a bachelor is of science degree",
+     -0.092
+    ],
+    [
+     "i graduated with a bachelor of science degree",
+     -0.357
+    ],
+    [
+     "i graduated with the bachelor is of science degree",
+     -0.499
+    ],
+    [
+     "i graduated with a bachelors of science degree",
+     -0.62
+    ],
+    [
+     "i graduated with a bachelor is of sciences degree",
+     -0.62
+    ]
+   ],
+   "llm1": "i graduated with a bachelor is of science degree",
+   "llm5": "i graduated with a bachelor of science degree",
+   "adaptive": "i graduated with a bachelor is of science degree",
+   "wer_top1": 0.25,
+   "wer_adapt": 0.25
+  },
+  {
+   "id": "common_voice_en_20049889",
+   "ref": "it is near the monument of king rama the onest",
+   "n": 1,
+   "nbest": [
+    [
+     "it is near the monument of king rama i",
+     -0.103
+    ],
+    [
+     "it is near the monument of king rama the onest",
+     -0.246
+    ],
+    [
+     "it is near the monument of king ramah i",
+     -0.41
+    ],
+    [
+     "it is near the monument of king rahma i",
+     -0.444
+    ],
+    [
+     "it is near the monument of king ramatha onest",
+     -0.473
+    ]
+   ],
+   "llm1": "it is near the monument of king rama i",
+   "llm5": "it is near the monument of king rama the onest",
+   "adaptive": "it is near the monument of king rama i",
+   "wer_top1": 0.2,
+   "wer_adapt": 0.2
+  },
+  {
+   "id": "common_voice_en_17256705",
+   "ref": "why did not you come to our launch party",
+   "n": 1,
+   "nbest": [
+    [
+     "why did not you come to our lunch party",
+     -0.095
+    ],
+    [
+     "why did not you come to our launch party",
+     -0.231
+    ],
+    [
+     "why did not you come to a lunch party",
+     -0.364
+    ],
+    [
+     "why did not you come to our branch party",
+     -0.419
+    ],
+    [
+     "why did not you come to a launch party",
+     -0.428
+    ]
+   ],
+   "llm1": "why did not you come to our lunch party",
+   "llm5": "why did not you come to our launch party",
+   "adaptive": "why did not you come to our lunch party",
+   "wer_top1": 0.111,
+   "wer_adapt": 0.111
+  },
+  {
+   "id": "common_voice_en_37876974",
+   "ref": "the cenotes have long been relied on by ancient and contemporary maya people",
+   "n": 1,
+   "nbest": [
+    [
+     "the senotes have long been relied on by ancient and contemporary maya people",
+     -0.113
+    ],
+    [
+     "the scenotes have long been relied on by ancient and contemporary maya people",
+     -0.205
+    ],
+    [
+     "the sea notes have long been relied on by ancient and contemporary maya people",
+     -0.279
+    ],
+    [
+     "the cenotes have long been relied on by ancient and contemporary maya people",
+     -0.291
+    ],
+    [
+     "the scenots have long been relied on by ancient and contemporary maya people",
+     -0.306
+    ]
+   ],
+   "llm1": "the senotes have long been relied on by ancient and contemporary maya people",
+   "llm5": "the cenotes have long been relied on by ancient and contemporary maya people",
+   "adaptive": "the senotes have long been relied on by ancient and contemporary maya people",
+   "wer_top1": 0.077,
+   "wer_adapt": 0.077
+  },
+  {
+   "id": "common_voice_en_22146112",
+   "ref": "several changes and switches were made to the event names throughout the years",
+   "n": 1,
+   "nbest": [
+    [
+     "several changes in switches remain to the event names throughout the years",
+     -0.121
+    ],
+    [
+     "several changes in switches remained to the event names throughout the years",
+     -0.174
+    ],
+    [
+     "several changes and switches remain to the event names throughout the years",
+     -0.189
+    ],
+    [
+     "several changes and switches remained to the event names throughout the years",
+     -0.254
+    ],
+    [
+     "several changes in switches remain to the event named throughout the years",
+     -0.29
+    ]
+   ],
+   "llm1": "several changes in switches remain to the event name throughout the years",
+   "llm5": "several changes in sponsors renamed the event throughout the years",
+   "adaptive": "several changes in switches remain to the event name throughout the years",
+   "wer_top1": 0.231,
+   "wer_adapt": 0.308
+  },
+  {
+   "id": "common_voice_en_13369512",
+   "ref": "every one knows best where the shoe pinches him",
+   "n": 1,
+   "nbest": [
+    [
+     "everyone knows best where the shoe pinches him",
+     -0.058
+    ],
+    [
+     "everyone knows best where the shoe pinch is him",
+     -0.45
+    ],
+    [
+     "everyone knows best where the shoe pinch is in",
+     -0.47
+    ],
+    [
+     "everyone knows best where the shoe pinches him .",
+     -0.494
+    ],
+    [
+     "everybody knows best where the shoe pinches him",
+     -0.502
+    ]
+   ],
+   "llm1": "everyone knows best where the shoe pinches him",
+   "llm5": "every one knows best where the shoe pinches him",
+   "adaptive": "everyone knows best where the shoe pinches him",
+   "wer_top1": 0.222,
+   "wer_adapt": 0.222
+  },
+  {
+   "id": "common_voice_en_17390227",
+   "ref": "it was not clear who had the right of way since the traffic lights were off",
+   "n": 1,
+   "nbest": [
+    [
+     "it was not clear who had the right of way since the traffic lights were on",
+     -0.083
+    ],
+    [
+     "it was not clear who had the right of way since the traffic lights were off",
+     -0.16
+    ],
+    [
+     "it was not clear who had the right of ways since the traffic lights were on",
+     -0.183
+    ],
+    [
+     "it was not clear who had the right away since the traffic lights were on",
+     -0.23
+    ],
+    [
+     "it was not clear who had the right a way since the traffic lights were on",
+     -0.249
+    ]
+   ],
+   "llm1": "it was not clear who had the right of way since the traffic lights were on",
+   "llm5": "it was not clear who had the right of way since the traffic lights were on",
+   "adaptive": "it was not clear who had the right of way since the traffic lights were on",
+   "wer_top1": 0.062,
+   "wer_adapt": 0.062
+  },
+  {
+   "id": "common_voice_en_25263250",
+   "ref": "den hides under sacks until it is safe to come out",
+   "n": 1,
+   "nbest": [
+    [
+     "den hides under sacs until it is safe to come out",
+     -0.123
+    ],
+    [
+     "den hides under sacks until it is safe to come out",
+     -0.188
+    ],
+    [
+     "then hides under sacs until it is safe to come out",
+     -0.28
+    ],
+    [
+     "then hides under sacks until it is safe to come out",
+     -0.328
+    ],
+    [
+     "den hides under sachs until it is safe to come out",
+     -0.338
+    ]
+   ],
+   "llm1": "the hedgehog hides under sacks until it is safe to come out",
+   "llm5": "then hides under sacks until it is safe to come out",
+   "adaptive": "the hedgehog hides under sacks until it is safe to come out",
+   "wer_top1": 0.091,
+   "wer_adapt": 0.182
+  },
+  {
+   "id": "common_voice_en_18909593",
+   "ref": "laura puts it on which prevents bob from possessing her",
+   "n": 1,
+   "nbest": [
+    [
+     "lara puts it on which prevents bob from possessing her",
+     -0.078
+    ],
+    [
+     "laura puts it on which prevents bob from possessing her",
+     -0.15
+    ],
+    [
+     "lara put it on which prevents bob from possessing her",
+     -0.451
+    ],
+    [
+     "clara puts it on which prevents bob from possessing her",
+     -0.453
+    ],
+    [
+     "lyra puts it on which prevents bob from possessing her",
+     -0.491
+    ]
+   ],
+   "llm1": "lara puts it on which prevents bob from possessing her",
+   "llm5": "lara puts it on which prevents bob from possessing her",
+   "adaptive": "lara puts it on which prevents bob from possessing her",
+   "wer_top1": 0.1,
+   "wer_adapt": 0.1
+  },
+  {
+   "id": "common_voice_en_32121556",
+   "ref": "a stationary steam engine at the upper end of the ropeway provided the power",
+   "n": 1,
+   "nbest": [
+    [
+     "a stationary steam engine at the upper end of the roadway provided the power",
+     -0.075
+    ],
+    [
+     "a stationary steam engine at the upper end of the ropeway provided the power",
+     -0.168
+    ],
+    [
+     "a stationary steam engine at the upper end of the robway provided the power",
+     -0.178
+    ],
+    [
+     "stationary steam engine at the upper end of the roadway provided the power",
+     -0.235
+    ],
+    [
+     "a stationary steam engine at the upper end of the subway provided the power",
+     -0.251
+    ]
+   ],
+   "llm1": "a stationary steam engine at the upper end of the roadway provided the power",
+   "llm5": "a stationary steam engine at the upper end of the ropeway provided the power",
+   "adaptive": "a stationary steam engine at the upper end of the roadway provided the power",
+   "wer_top1": 0.071,
+   "wer_adapt": 0.071
+  },
+  {
+   "id": "common_voice_en_24092346",
+   "ref": "i can not find out what model of car it was",
+   "n": 1,
+   "nbest": [
+    [
+     "i can not find out what model of carrot was",
+     -0.09
+    ],
+    [
+     "i can not find out what model of car it was",
+     -0.197
+    ],
+    [
+     "i can not find out what model of carrot was .",
+     -0.367
+    ],
+    [
+     "i can not find out what model of carrott was",
+     -0.369
+    ],
+    [
+     "i can not find out what model of carrett was",
+     -0.412
+    ]
+   ],
+   "llm1": "i can not find out what model of carrot was",
+   "llm5": "i can not find out what model of car it was",
+   "adaptive": "i can not find out what model of carrot was",
+   "wer_top1": 0.182,
+   "wer_adapt": 0.182
+  },
+  {
+   "id": "common_voice_en_23067623",
+   "ref": "phonetic studies have demonstrated that the defining characteristic of such vowels is low pitch",
+   "n": 1,
+   "nbest": [
+    [
+     "fanatic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+     -0.097
+    ],
+    [
+     "phonetic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+     -0.181
+    ],
+    [
+     "phenetic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+     -0.233
+    ],
+    [
+     "fnatic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+     -0.234
+    ],
+    [
+     "phenatic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+     -0.238
+    ]
+   ],
+   "llm1": "fanatic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+   "llm5": "phonetic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+   "adaptive": "fanatic studies have demonstrated that the defining characteristics of such vowels is low pitch",
+   "wer_top1": 0.143,
+   "wer_adapt": 0.143
+  }
+ ]
+}

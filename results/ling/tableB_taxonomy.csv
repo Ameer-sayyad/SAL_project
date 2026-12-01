@@ -1,0 +1,12 @@
+,Whisper top-1,LLM set 1,LLM set 5,Adaptive (LTT),Adaptive vs top-1 (%),LLM5 vs top-1 (%)
+deletion: content,440.0,605.0,433.0,465.0,5.7,-1.6
+deletion: function word,435.0,449.0,296.0,326.0,-25.1,-32.0
+function word / syntax-context,1508.0,1410.0,952.0,1020.0,-32.4,-36.9
+homophone,326.0,242.0,183.0,202.0,-38.0,-43.9
+insertion: content,789.0,612.0,423.0,463.0,-41.3,-46.4
+insertion: function word,531.0,497.0,348.0,371.0,-30.1,-34.5
+morphology (inflection/derivation),606.0,501.0,383.0,396.0,-34.7,-36.8
+near-homophone / acoustic confusion,1009.0,809.0,514.0,569.0,-43.6,-49.1
+other lexical (context/semantic),824.0,782.0,593.0,600.0,-27.2,-28.0
+rare word / name / OOV-like,2443.0,2009.0,1587.0,1665.0,-31.8,-35.0
+TOTAL,8911.0,7916.0,5712.0,6077.0,-31.8,-35.9

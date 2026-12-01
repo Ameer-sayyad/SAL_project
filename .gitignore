@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.hf_token
+*.token
+.env
+venv/
+data/
+common_voice_subset/
+tmp_cfg/
+gpu_guard.log
+*.partial.json
+hypotheses_partial.csv
+training_args.bin

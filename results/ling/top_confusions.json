@@ -1,0 +1,302 @@
+{
+ "homophone": [
+  [
+   "principal -> principle",
+   3
+  ],
+  [
+   "tea -> t",
+   3
+  ],
+  [
+   "sheppard -> shepard",
+   3
+  ],
+  [
+   "hanson -> hansen",
+   3
+  ],
+  [
+   "passed -> past",
+   2
+  ],
+  [
+   "herald -> harold",
+   2
+  ],
+  [
+   "plain -> plane",
+   2
+  ],
+  [
+   "councilor -> counselor",
+   2
+  ],
+  [
+   "madam -> madame",
+   2
+  ],
+  [
+   "sizeable -> sizable",
+   2
+  ],
+  [
+   "jeanne -> jean",
+   2
+  ],
+  [
+   "see -> c",
+   2
+  ]
+ ],
+ "rare word / name / OOV-like": [
+  [
+   "chiayi -> chiagi",
+   3
+  ],
+  [
+   "rama -> wama",
+   3
+  ],
+  [
+   "hadn -> had",
+   2
+  ],
+  [
+   "rufous -> roofish",
+   2
+  ],
+  [
+   "nutfield -> nuffield",
+   2
+  ],
+  [
+   "nougat -> nugget",
+   2
+  ],
+  [
+   "wi -> wifi",
+   2
+  ],
+  [
+   "precipitation -> percipitation",
+   2
+  ],
+  [
+   "cutwaters -> waters",
+   2
+  ],
+  [
+   "asterix -> asterisk",
+   2
+  ],
+  [
+   "litchfield -> lichfield",
+   2
+  ],
+  [
+   "bachelors -> is",
+   2
+  ]
+ ],
+ "function word / syntax-context": [
+  [
+   "a -> the",
+   54
+  ],
+  [
+   "in -> and",
+   47
+  ],
+  [
+   "and -> in",
+   44
+  ],
+  [
+   "the -> a",
+   37
+  ],
+  [
+   "the -> this",
+   24
+  ],
+  [
+   "s -> is",
+   22
+  ],
+  [
+   "he -> you",
+   18
+  ],
+  [
+   "t -> not",
+   16
+  ],
+  [
+   "its -> is",
+   13
+  ],
+  [
+   "were -> are",
+   10
+  ],
+  [
+   "was -> is",
+   10
+  ],
+  [
+   "the -> their",
+   10
+  ]
+ ],
+ "near-homophone / acoustic confusion": [
+  [
+   "said -> set",
+   9
+  ],
+  [
+   "had -> have",
+   7
+  ],
+  [
+   "he -> here",
+   6
+  ],
+  [
+   "women -> woman",
+   4
+  ],
+  [
+   "many -> mini",
+   3
+  ],
+  [
+   "ripe -> right",
+   3
+  ],
+  [
+   "away -> way",
+   3
+  ],
+  [
+   "had -> has",
+   3
+  ],
+  [
+   "mohammad -> muhammad",
+   3
+  ],
+  [
+   "began -> begin",
+   3
+  ],
+  [
+   "coal -> call",
+   2
+  ],
+  [
+   "mines -> minds",
+   2
+  ]
+ ],
+ "other lexical (context/semantic)": [
+  [
+   "north -> northwest",
+   4
+  ],
+  [
+   "home -> homemade",
+   2
+  ],
+  [
+   "berkshire -> brookshire",
+   2
+  ],
+  [
+   "rail -> railroad",
+   2
+  ],
+  [
+   "valley -> belly",
+   2
+  ],
+  [
+   "won -> want",
+   2
+  ],
+  [
+   "southeast -> east",
+   2
+  ],
+  [
+   "road -> world",
+   2
+  ],
+  [
+   "south -> southwest",
+   2
+  ],
+  [
+   "whinnying -> winning",
+   2
+  ],
+  [
+   "c -> come",
+   2
+  ],
+  [
+   "s -> swat",
+   2
+  ]
+ ],
+ "morphology (inflection/derivation)": [
+  [
+   "boy -> boys",
+   7
+  ],
+  [
+   "believed -> believe",
+   5
+  ],
+  [
+   "returned -> return",
+   4
+  ],
+  [
+   "asked -> ask",
+   4
+  ],
+  [
+   "used -> use",
+   4
+  ],
+  [
+   "joined -> join",
+   4
+  ],
+  [
+   "called -> call",
+   3
+  ],
+  [
+   "continued -> continue",
+   3
+  ],
+  [
+   "received -> receive",
+   3
+  ],
+  [
+   "album -> albums",
+   3
+  ],
+  [
+   "seemed -> seems",
+   3
+  ],
+  [
+   "politician -> politicians",
+   2
+  ]
+ ]
+}

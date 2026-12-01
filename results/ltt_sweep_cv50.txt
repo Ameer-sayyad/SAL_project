@@ -1,0 +1,206 @@
+=== alpha=0.0100
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+[LTT] No successful trials.
+
+Done.
+=== alpha=0.0120
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.012, delta: 0.1
+Trials: 17 successful
+  Average coverage: 0.990 ± 0.000
+  Average set size: 3.16 ± 0.11
+  Average lambda: 0.983
+  Selected WER: 0.0627 ± 0.0009
+  Best possible WER: 0.0529
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0847 ± 0.0011
+  vs 2 hyp: 0.0723 ± 0.0009
+  vs 3 hyp: 0.0672 ± 0.0009
+  vs 4 hyp: 0.0643 ± 0.0009
+  vs 5 hyp: 0.0618 ± 0.0009
+
+Selected (size=3.16, WER=0.0627) is under fixed curve (est WER=0.0668) by 0.0041
+Best WER + α = 0.0649
+
+Done.
+=== alpha=0.0140
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.014, delta: 0.1
+Trials: 30 successful
+  Average coverage: 0.989 ± 0.001
+  Average set size: 2.69 ± 0.14
+  Average lambda: 0.923
+  Selected WER: 0.0639 ± 0.0013
+  Best possible WER: 0.0526
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0842 ± 0.0011
+  vs 2 hyp: 0.0719 ± 0.0010
+  vs 3 hyp: 0.0669 ± 0.0009
+  vs 4 hyp: 0.0639 ± 0.0009
+  vs 5 hyp: 0.0614 ± 0.0009
+
+Selected (size=2.69, WER=0.0639) is under fixed curve (est WER=0.0684) by 0.0045
+Best WER + α = 0.0666
+
+Done.
+=== alpha=0.0160
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.016, delta: 0.1
+Trials: 30 successful
+  Average coverage: 0.987 ± 0.001
+  Average set size: 2.27 ± 0.08
+  Average lambda: 0.841
+  Selected WER: 0.0656 ± 0.0013
+  Best possible WER: 0.0526
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0842 ± 0.0011
+  vs 2 hyp: 0.0719 ± 0.0010
+  vs 3 hyp: 0.0669 ± 0.0009
+  vs 4 hyp: 0.0639 ± 0.0009
+  vs 5 hyp: 0.0614 ± 0.0009
+
+Selected (size=2.27, WER=0.0656) is under fixed curve (est WER=0.0705) by 0.0049
+Best WER + α = 0.0686
+
+Done.
+=== alpha=0.0180
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.018, delta: 0.1
+Trials: 30 successful
+  Average coverage: 0.985 ± 0.001
+  Average set size: 2.03 ± 0.10
+  Average lambda: 0.774
+  Selected WER: 0.0675 ± 0.0015
+  Best possible WER: 0.0526
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0842 ± 0.0011
+  vs 2 hyp: 0.0719 ± 0.0010
+  vs 3 hyp: 0.0669 ± 0.0009
+  vs 4 hyp: 0.0639 ± 0.0009
+  vs 5 hyp: 0.0614 ± 0.0009
+
+Selected (size=2.03, WER=0.0675) is under fixed curve (est WER=0.0717) by 0.0042
+Best WER + α = 0.0706
+
+Done.
+=== alpha=0.0200
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.02, delta: 0.1
+Trials: 30 successful
+  Average coverage: 0.983 ± 0.001
+  Average set size: 1.81 ± 0.05
+  Average lambda: 0.684
+  Selected WER: 0.0692 ± 0.0013
+  Best possible WER: 0.0526
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0842 ± 0.0011
+  vs 2 hyp: 0.0719 ± 0.0010
+  vs 3 hyp: 0.0669 ± 0.0009
+  vs 4 hyp: 0.0639 ± 0.0009
+  vs 5 hyp: 0.0614 ± 0.0009
+
+Selected (size=1.81, WER=0.0692) is under fixed curve (est WER=0.0742) by 0.0050
+Best WER + α = 0.0726
+
+Done.
+=== alpha=0.0240
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.024, delta: 0.1
+Trials: 30 successful
+  Average coverage: 0.980 ± 0.001
+  Average set size: 1.50 ± 0.04
+  Average lambda: 0.535
+  Selected WER: 0.0730 ± 0.0013
+  Best possible WER: 0.0526
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0842 ± 0.0011
+  vs 2 hyp: 0.0719 ± 0.0010
+  vs 3 hyp: 0.0669 ± 0.0009
+  vs 4 hyp: 0.0639 ± 0.0009
+  vs 5 hyp: 0.0614 ± 0.0009
+
+Selected (size=1.50, WER=0.0730) is under fixed curve (est WER=0.0781) by 0.0051
+Best WER + α = 0.0766
+
+Done.
+=== alpha=0.0280
+Loaded 15000 samples from ../work/cv50/risk_control_input.csv
+
+--- Running LTT ---
+
+
+============================================================
+LTT Results Summary
+============================================================
+Target alpha: 0.028, delta: 0.1
+Trials: 30 successful
+  Average coverage: 0.976 ± 0.001
+  Average set size: 1.29 ± 0.03
+  Average lambda: 0.420
+  Selected WER: 0.0764 ± 0.0014
+  Best possible WER: 0.0526
+
+Comparison with fixed set sizes:
+  vs 1 hyp: 0.0842 ± 0.0011
+  vs 2 hyp: 0.0719 ± 0.0010
+  vs 3 hyp: 0.0669 ± 0.0009
+  vs 4 hyp: 0.0639 ± 0.0009
+  vs 5 hyp: 0.0614 ± 0.0009
+
+Selected (size=1.29, WER=0.0764) is under fixed curve (est WER=0.0806) by 0.0043
+Best WER + α = 0.0806
+
+Done.
+SWEEP_DONE

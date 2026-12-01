@@ -1,0 +1,9 @@
+,fixed by adaptive GER,newly introduced,net
+homophone,153,29,124
+rare word / name / OOV-like,940,162,778
+other lexical (context/semantic),378,154,224
+deletion: function word,191,82,109
+morphology (inflection/derivation),322,112,210
+function word / syntax-context,605,117,488
+near-homophone / acoustic confusion,544,104,440
+deletion: content,172,197,-25

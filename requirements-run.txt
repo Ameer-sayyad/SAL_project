@@ -1,0 +1,23 @@
+# Exact versions used for the runs in this repo (Python 3.10, CUDA 12.8, RTX PRO 4000 Blackwell 24 GB)
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.2
+PyYAML==6.0.3
+tqdm==4.70.1
+matplotlib==3.10.9
+torch==2.7.1
+transformers==4.57.1
+peft==0.20.0
+accelerate==1.14.0
+bitsandbytes==0.50.2
+datasets==5.0.1
+evaluate==0.4.6
+safetensors==0.8.0
+openai-whisper==20250625
+librosa==0.11.0
+num2words==0.5.14
+jiwer==4.0.0
+nltk==3.10.3
+reportlab==5.1.0
+pillow==12.3.0
+nvidia-ml-py==13.615.71

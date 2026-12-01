@@ -1,0 +1,11 @@
+,1,2,3,4,5
+homophone,6.3,6.7,3.7,3.9,2.1
+rare word / name / OOV-like,17.4,19.4,23.0,30.5,30.7
+deletion: content,5.2,5.2,4.7,5.3,4.6
+near-homophone / acoustic confusion,16.0,13.6,14.7,12.6,7.8
+insertion: function word,5.5,5.0,5.4,4.5,7.5
+other lexical (context/semantic),6.2,6.6,7.1,8.6,11.6
+insertion: content,8.3,8.5,8.0,7.5,10.2
+function word / syntax-context,18.4,18.0,17.6,14.7,17.7
+morphology (inflection/derivation),10.4,10.5,9.1,6.9,4.4
+deletion: function word,6.2,6.4,6.7,5.5,3.4

@@ -1,0 +1,23 @@
+# Dataset
+dataset: chime4
+seed: 42
+
+# Stage 1
+whisper_model: large-v2
+beam_width: 50
+
+# Stage 4 risk control
+gamma: 0.5
+tau: 1.0
+max_set_size: 5
+alpha_range: [0.0153, 0.0576]
+delta: 0.25
+B: 1.25
+beta: 1.25
+n_trials: 50
+calib_fraction: 0.4
+
+# LLM (Stage 3)
+llm_model: meta-llama/Llama-2-7b-hf
+lora_r: 16
+lora_alpha: 32

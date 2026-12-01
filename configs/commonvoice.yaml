@@ -1,0 +1,44 @@
+# Dataset
+dataset: tedlium
+seed: 42
+
+# Stage 1
+whisper_model: base
+beam_width: 60
+
+# Stage 4 risk control
+gamma: 1.0
+tau: 0.05
+max_set_size: 5
+alpha_range: [0.017, 0.03]  # ~1.7%–3% in decimal
+delta: 0.25
+B: 1.25
+beta: 1.25
+n_trials: 50
+calib_fraction: 0.4
+
+# LLM (Stage 3: finetune + inference)
+llm_model: meta-llama/Llama-2-7b-hf
+lora_r: 16
+lora_alpha: 32
+# Optional: hf_token or set HF_TOKEN for gated models
+# num_train_epochs: 5
+# per_device_train_batch_size: 4
+# gradient_accumulation_steps: 8
+# learning_rate: 1e-4
+# load_in_4bit: false  # or use --use_4bit when running finetune_llm.py
+# lora_checkpoint: path/to/trained/lora  # for run_llm_inference if not using finetuned_lora/final_model
+
+# --- deviations for this run (see README.md, "Deviations") ---
+llm_model: meta-llama/Llama-2-7b-hf
+load_in_4bit: true
+num_train_epochs: 5
+per_device_train_batch_size: 32
+gradient_accumulation_steps: 1
+learning_rate: 1.0e-4
+max_length: 320
+gamma: 0.0
+tau: 1.0
+alpha_range: [0.0138, 0.0374]
+delta: 0.10
+n_trials: 30
