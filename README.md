@@ -60,7 +60,7 @@ logs/                        LLM training logs
 ## Reproducing
 
 ```bash
-pip install -r requirements-run.txt        # also: python -c "import nltk; nltk.download('cmudict'); nltk.download('averaged_perceptron_tagger_eng')"
+pip install -r requirements.txt        # also: python -c "import nltk; nltk.download('cmudict'); nltk.download('averaged_perceptron_tagger_eng')"
 export HF_TOKEN=...                        # Llama-2 access
 # 0. Common Voice subset (CC0): put train.tsv and clips/ under common_voice_subset/, then
 python tools/make_manifest.py 50000 outputs/commonvoice/manifest.csv
