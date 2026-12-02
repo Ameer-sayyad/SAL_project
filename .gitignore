@@ -11,3 +11,4 @@ gpu_guard.log
 *.partial.json
 hypotheses_partial.csv
 training_args.bin
+testset/

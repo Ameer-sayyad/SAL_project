@@ -91,6 +91,13 @@ from the repository root. Check the script's `--help` for exact arguments; the c
 Compute used: one 24 GB GPU (NVIDIA RTX PRO 4000 Blackwell), kept below 90% utilisation / 22 GB by `tools/guard3.py`
 (batch sizes were tuned to fit; the number of samples and the procedure were not changed).
 
+## Test set
+
+Test files (no audio): <https://drive.google.com/drive/folders/15ENqGmFvBqgx3WkZa9xJD1SswQVQP0ND>
+
+* `commonvoice_test_10000.zip`: the 10,000-utterance Common Voice test split (reference transcript, Whisper 5-best with scores, LLM outputs for set sizes 1-5 and their WERs). Same rows as `split == test` in `outputs/commonvoice/risk_control_input.csv`.
+* `tedlium3_test_hypotheses.csv`, `tedlium3_test_risk_control_input.csv`: the 1,155-utterance TED-LIUM-3 test set (reference, Whisper 5-best with scores; LLM outputs and WERs).
+
 ## Data licences
 
 Common Voice is CC0; TED-LIUM 3 is CC BY-NC-ND 3.0 (not redistributed here: `outputs/ted_legacy_test` contains only text
